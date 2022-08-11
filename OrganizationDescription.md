@@ -1,1 +1,0 @@
-# OpenHarmony三方组件库私有仓组织，存放openharmony三方组件子项目代码仓
