@@ -5,12 +5,12 @@ OpenHarmony三方库SIG，汇集OpenHarmony系统上的软件三方库，帮助�
 
 # 工作目标和范围
 - 联合各厂商，开发者等完成三方库共建、汇聚、分享。
-- 扩展js/arkTs三方库数量。
-- 扩展c/c++三方库数量。
+- 扩展js/arkTs三方库。
+- 扩展c/c++三方库。
 
 
 # 查找OpenHarmony三方库
-- [三方组件资源汇总](https://gitee.com/openharmony-tpc/tpc_resource)
+- [三方库资源汇总](https://gitee.com/openharmony-tpc/tpc_resource)
 - [OpenHarmony三方库中心仓](https://ohpm.openharmony.cn/)
 
 # 使用OpenHarmony三方库
@@ -21,7 +21,7 @@ OpenHarmony三方库SIG，汇集OpenHarmony系统上的软件三方库，帮助�
 - [移植js三方库](/contribute/js.md)
 - [移植c/c++三方库](/contribute/c.md)
 - [OpenHarmony三方库发布标准](/contribute/standard.md)
-- [发布OpenHarmony三方库中心仓](/contribute/ohpm.md)
+- [发布到OpenHarmony三方库中心仓](/contribute/ohpm.md)
 - [贡献到Openharmony-TPC](/contribute/tpc.md)
 
 # 治理规则
