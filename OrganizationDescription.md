@@ -8,7 +8,7 @@ OpenHarmony-TPC由OpenHarmony知识体系工作组下属的OpenHarmony三方库S
 
 
 # 查找OpenHarmony三方库
-- [三方组件资源汇总](https://gitee.com/openharmony-tpc/tpc_resource)
+- [三方库资源汇总](https://gitee.com/openharmony-tpc/tpc_resource)
 - [OpenHarmony三方库中心仓](https://ohpm.openharmony.cn/)
 
 # 使用OpenHarmony三方库
