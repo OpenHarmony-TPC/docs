@@ -24,7 +24,6 @@ publish 命令其他使用方法及相关规则，请参阅 ohpm publish 常用�
 
 创建上架审核单成功通知消息示例：
 
-
 ## 等待审核
 审核通过之后将会给您的账户发送 “审核通过”通知，您可登录OpenHarmony三方库中心仓个人中心管理界面，关注【个人中心】-【消息】通知。
 
@@ -36,3 +35,7 @@ publish 命令其他使用方法及相关规则，请参阅 ohpm publish 常用�
 登录OpenHarmony三方库中心仓，在【个人中心】-【Package】管理界面，查看已发布的三方库审核、上下架状态。
 
 ![img](../imgs/ohpm_package.png)
+
+## 【可选】将三方库发布到社区“三方库资源汇总”
+
+将三方库按照库分类三放到[三方库资源汇总](https://gitee.com/openharmony-tpc/tpc_resource)的社区共建下。
