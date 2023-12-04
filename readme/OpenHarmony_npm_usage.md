@@ -4,8 +4,6 @@ OpenHarmony js/ts三方库使用的是OpenHarmony npm包，它是在传统的npm
 
 OpenHarmony npm共享包的实现依赖于npm，因此您需要了解和掌握npm的基础功能和机制，可通过[npm官方文档](https://docs.npmjs.com/about-npm)进行了解
 
-
-
 # 如何安装OpenHarmony npm包
 a. 设置 OpenHarmony推荐的npm专用仓库（如果使用DevEco Studio 3.0 Beta3及以上版本的命令行窗口，则可忽略此步骤）
 ```

@@ -1,0 +1,3 @@
+# OpenHarmony-TPC开源合规指导
+
+OpenHarmony-TPC社区作为OpenHarmony开源三方库的主干仓，理应遵循[OpenHarmony社区开源合规规范及指导](https://gitee.com/openharmony/docs/blob/master/zh-cn/contribute/OpenHarmony%E7%A4%BE%E5%8C%BA%E5%BC%80%E6%BA%90%E5%90%88%E8%A7%84%E8%A7%84%E8%8C%83%E5%8F%8A%E6%8C%87%E5%AF%BC.md)。但由于OpenHarmony-TPC的特殊性，其不涉及该指导文档中的[第三方开源软件引入](https://gitee.com/openharmony/docs/blob/master/zh-cn/contribute/OpenHarmony%E7%A4%BE%E5%8C%BA%E5%BC%80%E6%BA%90%E5%90%88%E8%A7%84%E8%A7%84%E8%8C%83%E5%8F%8A%E6%8C%87%E5%AF%BC.md#%E7%AC%AC%E4%B8%89%E6%96%B9%E5%BC%80%E6%BA%90%E8%BD%AF%E4%BB%B6%E5%BC%80%E6%BA%90%E5%BC%95%E5%85%A5%E5%8F%8A%E9%80%80%E5%87%BA)部分，但需增加[第三方开源软件贡献指导](./OpenHarmony-TPC%E5%BC%80%E6%BA%90%E8%BD%AF%E4%BB%B6%E8%B4%A1%E7%8C%AE%E6%8C%87%E5%AF%BC.md)。

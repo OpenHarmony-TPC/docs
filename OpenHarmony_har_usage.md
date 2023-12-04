@@ -2,8 +2,6 @@
 
 OpenHarmony js/ts三方库使用的是OpenHarmony静态共享包，即HAR(Harmony Archive)，可以包含js/ts代码、c++库、资源和配置文件。通过HAR，可以实现多个模块或者多个工程共享ArkUI组件、资源等相关代码。HAR不同于HAP，不能独立安装运行在设备上，只能作为应用模块的依赖项被引用。
 
-
-
 # 如何安装OpenHarmony HAR
 引用三方HAR，包括从仓库进行安装和从本地库模块中进行安装两种方式。 
 ## 引用仓库安装的HAR：  
@@ -43,8 +41,6 @@ ohpm install
 ## 在引用OpenHarmony HAR时，请注意以下事项：   
 - 当前只支持在模块和工程下的oh-package.json5文件中声明dependencies依赖，才会被当做OpenHarmony依赖使用，并在编译构建过程中进行相应的处理。
 - 引用的模块的compileSdkVersion不能低于其依赖的OpenHarmony ohpm三方包（可在oh_modules目录下，找到引用的ohpm包的src > main > module.json5 中查看）。
-
-
 
 ## 引用OpenHarmony HAR hml页面  
 在JS工程范式中，组件功能由hml承载，开发者可以在JS工程的hml页面通过<element>标签来引入OpenHarmony HAR中的共享hml页面，示例如下：
