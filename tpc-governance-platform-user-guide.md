@@ -64,14 +64,15 @@ TPC治理相关功能作为模块在OSS-Compass Saas平台对外提供服务，�
 <p align="center">图7 OSS-Compass账户设置</p>
 
 ## 沙箱（孵化准备）项目
-### 沙箱项目报告申请
-当您需要申请将相关项目进入OpenHarmony TPC沙箱项目时，您需要先完成沙箱报告申请，你可按照下图路径进入相关页面。
+## 孵化项目
+### 孵化项目报告申请
+当您需要申请将相关项目进入OpenHarmony TPC孵化项目时，您需要先完成项目报告申请，你可按照**TPC治理-孵化项目-报告申请**路径进入相关页面，见图8：
 
 <p align="center">
-  <img src="./imgs/sanbox-report-application.png" alt="Description" width="600"/>
+  <img src="./imgs/incubation-report-application.png" alt="Description" width="600"/>
 </p>
 
-<p align="center">图8 沙箱报告申请</p>
+<p align="center">图8 孵化项目报告申请</p>
 
 相关字段带'*'星号为必填，字段解释如下：  
 | **字段** | **描述** | **是否必选** |  
@@ -80,57 +81,61 @@ TPC治理相关功能作为模块在OSS-Compass Saas平台对外提供服务，�
 | 所属领域 | 根据软件性质选择对应领域分类，可选UI、数据库、网络协议等 | 是 |
 | 开发商 | 软件厂商或者作者信息，个人项目提供代码托管平台ID | 是 |
 | 官网地址 | 软件官方网站，无单独介绍网站可填写源码地址 | 是 |
-| 源码地址 | 软件源码地址，优选提供Github、Gitee等主流代码托管平台地址 | 是 |
 | 编程语言 | 软件主要编程语言，提供代码行数占比最高的编程语言 | 是 |
-| 漏洞响应机制 | 提供软件对应漏洞反馈、响应服务链接 | 否 |
-| 漏洞披露机制 | 提供软件对应漏洞披露服务链接 | 否 |
+| 源码地址 | 软件源码地址，优选提供Github、Gitee等主流代码托管平台地址 | 是 |
+| 引入方式 | 提供软件引入方式，可为Java库适配、JS/TS适配、C/C++库移植和参考 | 是 |
+| 漏洞响应机制 | 提供软件对应漏洞反馈、响应服务链接 | 是 |
 
 填写完相关字段后点击**提交**按钮将跳转到**申请列表界面**。
 
-### 沙箱项目报告查看
-完成报告提交后可在**TPC治理-沙箱项目-申请列表**查看申请报告和历史报告状态，见图9： **生成中**表示项目正在分析，**生成成功**表示报告已生成，可点击查看报告详情，见图10。
+### 孵化项目报告查看
+完成报告提交后可在**TPC治理-孵化项目-申请列表**查看申请报告和历史报告状态，见图9： **生成中**表示项目正在分析，**生成成功**表示报告已生成，可点击查看报告详情，见图10。
 
 <p align="center">
-  <img src="./imgs/sanbox-report-list.png" alt="Description" width="600"/>
+  <img src="./imgs/incubation-report-list.png" alt="Description" width="600"/>
 </p>
 
-<p align="center">图9 沙箱报告列表</p>
+<p align="center">图9 孵化项目报告列表</p>
 
 <p align="center">
-  <img src="./imgs/sanbox-report-details.png" alt="Description" width="600"/>
+  <img src="./imgs/incubation-report-details.png" alt="Description" width="600"/>
 </p>
 
-<p align="center">图10 沙箱报告详情</p>
+<p align="center">图10 孵化项目报告详情</p>
 
-### 沙箱项目申请
-完成沙箱项目报告生成后，可进行沙箱项目申请，可按照**TPC治理-沙箱项目-沙箱项目申请**路径进入申请界面，见图11。
+**注：** 当前平台提供**基础信息修改**能力，用户可在报告详情界面基础信息栏点击右上角修改按钮直接修正信息，当前仅支持软件名称、领域、开发商等基础信息修改，且要求相关修改人员具有报告管理权限（通常为报告提交人）。如您在基础信息栏目未见修改按钮，说明您不具备此报告的修改权限，可联系报告提交人操作。
+
+### 孵化项目申请
+完成孵化项目报告生成后，可进行孵化项目申请，可按照**TPC治理-孵化项目-选型申请**路径进入申请界面，见图11：
 
 <p align="center">
-  <img src="./imgs/sanbox-project-application.png" alt="Description" width="600"/>
+  <img src="./imgs/incubation-project-application.png" alt="Description" width="600"/>
 </p>
 
-<p align="center">图11 沙箱项目申请界面</p>
+<p align="center">图11 孵化项目申请界面</p>
 
 点击选择软件选择对应报告：
 
 <p align="center">
-  <img src="./imgs/sanbox-project-application-report-choose.png" alt="Description" width="600"/>
+  <img src="./imgs/incubation-project-application-report-choose.png" alt="Description" width="600"/>
 </p>
 
-<p align="center">图12 沙箱项目申请报告选择界面</p>
+<p align="center">图12 孵化项目申请报告选择界面</p>
 
-选择报告后完成提交需进一步补充建仓、引入方式、孵化周期等信息，相关内容均为必填：
+选择报告后完成提交需进一步补充孵化周期、需求来源、建仓等信息，相关内容均为必填：
 
 <p align="center">
-  <img src="./imgs/sanbox-project-application-info.png" alt="Description" width="600"/>
+  <img src="./imgs/incubation-project-application-info.png" alt="Description" width="600"/>
 </p>
 
-<p align="center">图13 沙箱项目申请信息填写</p>
+<p align="center">图13 孵化项目申请信息填写</p>
 
 完成相关信息填写后提交申请将跳转至Gitee仓库**OpenHarmony-TPC/docs**创建Issue，Issue内容已根据社区所填内容自动生成，再次检查无误后可直接点击创建Issue按钮：
 
 <p align="center">
-  <img src="./imgs/sanbox-issue-create.png" alt="Description" width="600"/>
+  <img src="./imgs/incubation-issue-create.png" alt="Description" width="600"/>
 </p>
 
-<p align="center">图14 沙箱项目申请Issue创建</p>
+<p align="center">图14 孵化项目申请Issue创建</p>
+
+Issue完成创建后，TPC SIG Leader和申请项目对应垂域Committer将收到邮件通知。
