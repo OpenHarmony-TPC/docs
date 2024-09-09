@@ -3,7 +3,7 @@
 | :----: | :----: | :----: | :----: |
 | UI（UI） | 夏峰 | 华为 | [@xiafeng_xf_admin](https://gitee.com/xiafeng_xf_admin) |
 | UI（UI） | 余香鑫 | 中软国际 | [@yuxiangxin](https://gitee.com/yuxiangxin) |
-| UI（UI） | 潘宏熙 |  | [@phx1986](https://gitee.com/phx1986) |
+| UI（UI） | 潘宏熙 | 中软国际 | [@phx1986](https://gitee.com/phx1986) |
 | UI（UI） | 李雨溪 | 深开鸿 | [@liyuxi0117](https://gitee.com/liyuxi0117) |
 | UI（UI） | 张梦寒 | 深开鸿 | [@zhangmh1819](https://gitee.com/zhangmh1819) |
 | UI（UI） | 庞伟 | 鸿湖万联 | [@paworcn](https://gitee.com/paworcn) |
@@ -25,7 +25,7 @@
 | 动画（Animation） | 夏峰 | 华为 | [@xiafeng_xf_admin](https://gitee.com/xiafeng_xf_admin) |
 | 网络及协议（Networking&Protocol） | 马迪欣 | 华为 | [@MaDiXin](https://gitee.com/MaDiXin) |
 | 网络及协议（Networking&Protocol） | 徐晓远 | 中软国际 | [@xuxiaoyuan94](https://gitee.com/xuxiaoyuan94) |
-| 网络及协议（Networking&Protocol） | 邱云 |  | [@cloudhos](https://gitee.com/cloudhos) |
+| 网络及协议（Networking&Protocol） | 邱云 | 中软国际 | [@cloudhos](https://gitee.com/cloudhos) |
 | 网络及协议（Networking&Protocol） | 石悌君 | 深开鸿 | [@shitijun](https://gitee.com/shitijun) |
 | 网络及协议（Networking&Protocol） | 李涛 | 深开鸿 | [@li-tao116](https://gitee.com/li-tao116) |
 | 网络及协议（Networking&Protocol） | 赵迎力 | 鸿湖万联 | [@ylzhaon](https://gitee.com/ylzhaon) |
@@ -79,5 +79,5 @@
 | 日志及调试（Logging&Debugging） | 胡瑞涛 | 深开鸿 | [@hu-ruitao](https://gitee.com/hu-ruitao) |
 | 日志及调试（Logging&Debugging） | 苟晶晶 | 深开鸿 | [@gou-jingjing](https://gitee.com/gou-jingjing) |
 | 日志及调试（Logging&Debugging） | 王枫 | 中科院软件所 | [@v11985](https://gitee.com/v11985) |
-| 日志及调试（Logging&Debugging） | 贾文洋 |  | [@wenyang-gitee](https://gitee.com/wenyang-gitee) |
+| 日志及调试（Logging&Debugging） | 贾文洋 | 中科院软件所 | [@wenyang-gitee](https://gitee.com/wenyang-gitee) |
 | 辅助实用（Utility） | 马迪欣 | 华为 | [@MaDiXin](https://gitee.com/MaDiXin) |
