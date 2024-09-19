@@ -1,25 +1,25 @@
 # docs
 
-## 介绍
+## Introduction
 
-docs是OpenHarmony三方组件库私有仓组织的一个文档仓，存放OpenHarmony三方组件子项目文档。
+docs serves as a documentation repository within the private warehouse organization of the OpenHarmony third-party component library. It stores sub-project documents of OpenHarmony third-party components.
 
-## OpenHarmony-TPC 开发者文档
+## OpenHarmony-TPC Developer Documentation
 
-### 开发者文档
+### Developer Documents
 
-- [如何创建新的三方库](./contribute/%E5%88%9B%E5%BB%BA%E4%B8%89%E6%96%B9%E5%BA%93%E5%B7%A5%E7%A8%8B%E6%8C%87%E5%AF%BC.md)
-- [如何移植js三方库](./contribute/adapter-guide/js%E7%A7%BB%E6%A4%8D%E9%80%82%E9%85%8D%E6%8C%87%E5%AF%BC.md)
-- [如何移植c/c++三方库](./contribute/adapter-guide/c_c%2B%2B%E7%A7%BB%E6%A4%8D%E9%80%82%E9%85%8D%E6%8C%87%E5%AF%BC.md)
-- [har包使用指导](./OpenHarmony_har_usage.md)
+- [Creating a Third-Party Library](./contribute/create-third-party-library.md)
+- [Porting a Third-Party JavaScript Library](./contribute/adapter-guide/port-third-party-js-library.md)
+- [Porting a Third-Party C/C++ Library](./contribute/adapter-guide/port-third-party-c-cpp-library.md)
+- [OpenHarmony HAR](./OpenHarmony_har_usage_EN.md)
 
-### 贡献者参考文档
+### Contributor References
 
-- [贡献三方库到OpenHarmony三方库中心仓](./contribute/ohpm%E5%8F%91%E5%B8%83%E6%8C%87%E5%AF%BC.md)
-- [贡献三方库到Openharmony-TPC](./contribute/TPC%E5%85%B1%E5%BB%BA%E6%8C%87%E5%AF%BC.md)
-- [OpenHarmony三方库发布标准](./contribute/TPC%E5%8F%91%E5%B8%83%E6%A0%87%E5%87%86.md)
-- [OpenHarmony-TPC开源合规规范](./contribute/rules/OpenHarmony-TPC%E5%BC%80%E6%BA%90%E5%90%88%E8%A7%84%E8%A7%84%E8%8C%83.md)
+- [Contributing a Third-Party Library to OpenHarmony Third-Party Library Repository](./contribute/contribute-third-party-library-to-openharmony-third-party-library-repository.md)
+- [Contributing a Third-Party Library to Openharmony-TPC](./contribute/contribute-third-party-library-to-openharmony-tpc.md)
+- [OpenHarmony Third-Party Library Release Standards](./contribute/third-party-library-release-standards.md)
+- [OpenHarmony-TPC Open-Source Compliance Policy](./contribute/rules/openharmony-tpc-open-source-compliance-policy.md)
 
-## 开源协议
+## License
 
-本项目基于 [Apache License 2.0](https://gitee.com/openharmony-tpc/docs/blob/master/LICENSE) ，请自由地享受和参与开源。
+This project is licensed under [Apache License 2.0](https://gitee.com/openharmony-tpc/docs/blob/master/LICENSE).
