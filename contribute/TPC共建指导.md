@@ -10,22 +10,7 @@
 
 ## OpenHarmony-sig建仓
 
-- 建仓申请
-
-  在OpenHarmony 架构SIG会议上申报议题，议题内容是申请建三方库仓。上会时需要准备建仓申请材料，会议上需要说明 三方库的背景，能力，价值以及选型。建仓会议申请请参照文档[sig管理](https://gitee.com/openharmony/community/blob/master/zh/sig_governance.md#21--openharmony-%E9%A1%B9%E7%9B%AE%E4%BB%93%E5%BA%93%E7%AE%A1%E7%90%86%E6%B5%81%E7%A8%8B)
-
-- 创建三方库SIG仓
-  
-  1. [登录OpenHarmony数字化平台](http://ci.openharmony.cn/workbench/cicd/codecontrol/list) <br>
-    &nbsp;![登录](../imgs/ci_login1.png)
-    &nbsp;![登录](../imgs/ci_login2.png)
-  2. 选SIG管理下的SIG仓申请     <br>
-    建仓具体步骤如下图所示：    <br>
-    &nbsp;![建仓步骤](../imgs/warehouse_create_step.png)
-  3. SIG建仓内容填写    <br>
-    &nbsp;![建仓内容填写](../imgs/warehouse_infomations.png)  <br>
-    ***建仓申请通过了构架SIG评审后，会议纪要会上传到:https://lists.openatom.io/hyperkitty/list/dev@openharmony.io/, 通过该网址按时间搜索到具体的纪要信息***
-  4. 填写完后后提交申请，可以通过`审批人`一栏联系当前的审批人进行审批，审批通过后仓库自动建成。
+[sig 建仓说明](./tpc_sig_apply.md)
 
 ## 门禁配置
 
