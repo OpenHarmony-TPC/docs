@@ -12,6 +12,7 @@ docs serves as a documentation repository within the private warehouse organizat
 - [Porting a Third-Party JavaScript Library](./contribute/adapter-guide/port-third-party-js-library.md)
 - [Porting a Third-Party C/C++ Library](./contribute/adapter-guide/port-third-party-c-cpp-library.md)
 - [OpenHarmony HAR](./OpenHarmony_har_usage_EN.md)
+- [Third-Party Librar discuss:OpenHarmony Developer Forum](https://forums.openharmony.cn/)
 
 ### Contributor References
 

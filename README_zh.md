@@ -12,6 +12,7 @@ docs是OpenHarmony三方组件库私有仓组织的一个文档仓，存放OpenH
 - [如何移植js三方库](./contribute/adapter-guide/js%E7%A7%BB%E6%A4%8D%E9%80%82%E9%85%8D%E6%8C%87%E5%AF%BC.md)
 - [如何移植c/c++三方库](./contribute/adapter-guide/c_c%2B%2B%E7%A7%BB%E6%A4%8D%E9%80%82%E9%85%8D%E6%8C%87%E5%AF%BC.md)
 - [har包使用指导](./OpenHarmony_har_usage.md)
+- [三方库技术交流阵地:OpenHarmony开发者论坛](https://forums.openharmony.cn/)
 
 ### 贡献者参考文档
 
