@@ -23,4 +23,4 @@ docs serves as a documentation repository within the private warehouse organizat
 
 ## License
 
-This project is licensed under [Apache License 2.0](https://gitee.com/openharmony-tpc/docs/blob/master/LICENSE).
+This project is licensed under [Apache License 2.0](https://gitcode.com/openharmony-tpc/docs/blob/master/LICENSE).
