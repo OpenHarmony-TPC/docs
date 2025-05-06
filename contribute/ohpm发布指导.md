@@ -38,4 +38,4 @@ publish 命令其他使用方法及相关规则，请参阅 ohpm publish 常用�
 
 ## 【可选】将三方库发布到社区“三方库资源汇总”
 
-将三方库按照库分类三放到[三方库资源汇总](https://gitee.com/openharmony-tpc/tpc_resource)的社区共建下。
+将三方库按照库分类三放到[三方库资源汇总](https://gitcode.com/openharmony-tpc/tpc_resource)的社区共建下。

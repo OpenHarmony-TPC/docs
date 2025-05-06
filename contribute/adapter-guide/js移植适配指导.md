@@ -35,7 +35,7 @@
 | aassertThrowError    | 检验actualvalue抛出Error内容是否是expectValue |
 | aassertUndefined    | 检验actualvalue是否是undefined |
 
-可以参考diff库的单元[测试用例](https://gitee.com/openharmony-tpc/openharmony_tpc_samples/tree/master/jsDiffDemo/entry/src/ohosTest/ets/test)：
+可以参考diff库的单元[测试用例](https://gitcode.com/openharmony-tpc/openharmony_tpc_samples/tree/master/jsDiffDemo/entry/src/ohosTest/ets/test)：
 
 根据对应的断言，运行测试用例，看源库的单元测试用例是否能通过。如果通过，则可以大概率该库在OpenHarmony系统下能运行。
 

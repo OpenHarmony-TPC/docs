@@ -19,7 +19,7 @@ C/C++三方库适配问题与解决方案
 
 OpenHarmony的应用编译开发使用的是[Deveco Studio](https://developer.harmonyos.com/cn/develop/deveco-studio#download)，而该工具目前只支持cmake的编译，但开源的C/C++三方库编译方式多样化，包含cmake，configured等方式。对于原生库cmake无法在IDE上编译构建的，我们需要分析问题原因并需要针对IDE修改原生CMakeLists.txt。而非cmake编译方式的三方库，我们也需要分析该库的编译方式进行手写CMakeLists.txt文件将该库编译方式改为cmake编译构建。这些过程比较耗时，尤其对一些大型的C/C++三方库。
 
-针对于这些问题，我们开发一套基于linux下用原生库的编译脚本进行交叉编译三方库的工具[lycium](https://gitee.com/openharmony-sig/tpc_c_cplusplus/tree/master/lycium)。该工具协助开发者，在 linux系统上快速编译构建能在OpenHamony上运行的c/c++ 三方库。
+针对于这些问题，我们开发一套基于linux下用原生库的编译脚本进行交叉编译三方库的工具[lycium](https://gitcode.com/openharmony-sig/tpc_c_cplusplus/tree/master/lycium)。该工具协助开发者，在 linux系统上快速编译构建能在OpenHamony上运行的c/c++ 三方库。
 
 使用lycium工具编译开源库，在lycium工具目录会生成usr目录，里面是三方库头文件及生成的库，该目录下存在已编译完成的32位和64位三方库。需要注意的是：
 ●有依赖库的必须将依赖库一起编译，否则框架无法进行编译。
@@ -28,7 +28,7 @@ OpenHarmony的应用编译开发使用的是[Deveco Studio](https://developer.ha
 
 ## 第三步：三方库测试验证
 
-业界内C/C++三方库测试框架多种多样，我们无法将其统一，因此为了保证原生库功能完整，我们基于原生库的测试用例进行测试验证。为此，我们集成了一套可以在OH环境上进行make test等操作的环境:[CITools](https://gitee.com/openharmony-sig/tpc_c_cplusplus/blob/master/lycium/CItools/README_zh.md) ，通过配置完这套环境，我们就可以在OH环境上运行原生库的测试用例了。
+业界内C/C++三方库测试框架多种多样，我们无法将其统一，因此为了保证原生库功能完整，我们基于原生库的测试用例进行测试验证。为此，我们集成了一套可以在OH环境上进行make test等操作的环境:[CITools](https://gitcode.com/openharmony-sig/tpc_c_cplusplus/blob/master/lycium/CItools/README_zh.md) ，通过配置完这套环境，我们就可以在OH环境上运行原生库的测试用例了。
 
 ## 第四步：三方库的使用
 
@@ -58,7 +58,7 @@ OpenHarmony的应用编译开发使用的是[Deveco Studio](https://developer.ha
 
 ## 第六步：规范源码目录
 
-参考[commons-compress](https://gitee.com/openharmony-tpc/CommonsCompress)三方库的目录，规范源码目录结构，把三方库的源码或二进制引入到cpp目录，在ets目录中引入js api。
+参考[commons-compress](https://gitcode.com/openharmony-tpc/CommonsCompress)三方库的目录，规范源码目录结构，把三方库的源码或二进制引入到cpp目录，在ets目录中引入js api。
 
 ```shell
 /commons-compress               # 三方库源代码

@@ -12,7 +12,7 @@ OpenHarmony-TPC三方开源软件大多是适配的第三开源软件，第三�
 2. 必须有明确的适配理由，若需要适配的软件在OpenHarmony、OpenHarmony-TPC中已存在，则无需适配，避免多版本共存增加维护的复杂性。
 3. 适配的软件应该在OpenHarmony上可以被正确构建，若该软件的运行或者构建依赖一个不能适配的组件，则不能适配该软件。
 4. **适配的软件包含不托管源码(对上游开源软件不做任何修改)、托管源码(对上游开源软件进行语言改写，功能适配等侵入式修改)：**
-   - 针对不托管源码但需要贡献demo代码体现该软件能力的，demo代码必须以源码方式呈现，其文件夹统一命名为`软件名称_demo`，其中软件名称和其官网保持一致，存放在[openharmony_tpc_samples](https://gitee.com/openharmony-tpc/openharmony_tpc_samples)仓库下。
+   - 针对不托管源码但需要贡献demo代码体现该软件能力的，demo代码必须以源码方式呈现，其文件夹统一命名为`软件名称_demo`，其中软件名称和其官网保持一致，存放在[openharmony_tpc_samples](https://gitcode.com/openharmony-tpc/openharmony_tpc_samples)仓库下。
    - 针对需要托管源码的软件，必须将其放置到单独的代码仓，仓库命名统一为`ohos_软件名称`，其中软件名称和其官网保持一致。若该软件引用多个开源软件部分能力，需要在README.OpenSource文件中补充对应软件的开源信息。
 5. 适配的软件应当完整保留上游软件的许可证及Copyright信息，不要修改第三方开源软件的原始许可证与Copyright信息。
 6. 不建议适配未发布正式版本（如只发布Beta版本）的开源软件。

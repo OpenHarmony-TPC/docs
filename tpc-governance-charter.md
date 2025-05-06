@@ -47,8 +47,8 @@ Sandbox项目处于技术验证阶段，未被APP实际依赖。
 1. **沙箱申请**：
     1. 如果项目已经建仓，可以直接建立对本项目的沙箱申请报告以及Issue（TODO）, 申请成为Sandbox项目。 
     2. 如果项目尚无正式建仓，仍然可以成为沙箱项目：
-        1. 根据具体诉求，建立三方库适配候选方案，就候选三方库建立[沙箱选型报告](https://gitee.com/openharmony-tpc/docs/blob/master/tpc-governance-platform-user-guide.md)。 
-        2. 对选型报告内容进行风险评估后，[创建Issue](https://gitee.com/openharmony-tpc/docs/blob/master/tpc-governance-platform-user-guide.md), 申请成为Sandbox项目。
+        1. 根据具体诉求，建立三方库适配候选方案，就候选三方库建立[沙箱选型报告](https://gitcode.com/openharmony-tpc/docs/blob/master/tpc-governance-platform-user-guide.md)。 
+        2. 对选型报告内容进行风险评估后，[创建Issue](https://gitcode.com/openharmony-tpc/docs/blob/master/tpc-governance-platform-user-guide.md), 申请成为Sandbox项目。
 2. **沙箱评审**：TPC-SIG Lead及 垂域Commiter 将根据孵化评审申请Issue，及相关评估报告, 集体决策其是否成为 Incubating项目。决策优先依托Issue。如有未决策事项，可以上升到SIG会议上进行评审。  
 3. **沙箱建仓**：对于沙箱项目，尚未被OpenHarmony社区正式接纳，所以不能在官方代码平台建仓，但是TPC SIG会提供相应建仓指导（TODO）在外部建仓。
 4. **沙箱认证项目**：通过沙箱评审项目，将获得沙箱徽章认证（TODO）（该徽章会明确声明：该项目尚未被OpenHarmony社区正式接纳），可在项目中使用。项目同时会在TPC 沙箱项目LandScape呈现。
@@ -79,10 +79,10 @@ Incubating项目已经被部分APP实际依赖使用，并有稳定的贡献者�
 
 
 1. **孵化申请**：
-    1. 如果项目在OpenHarmony社区以外已经建仓，同时没有将代码仓迁移到[OH官方代码平台](https://gitee.com/openharmony-sig)的诉求，可以直接建立对本项目的孵化申请报告以及Issue（TODO）, 申请成为Incubating项目。**注**：项目必须已经被至少一个鸿蒙单框架APP实际依赖使用，才可申请成为孵化项目。 
+    1. 如果项目在OpenHarmony社区以外已经建仓，同时没有将代码仓迁移到[OH官方代码平台](https://gitcode.com/openharmony-sig)的诉求，可以直接建立对本项目的孵化申请报告以及Issue（TODO）, 申请成为Incubating项目。**注**：项目必须已经被至少一个鸿蒙单框架APP实际依赖使用，才可申请成为孵化项目。 
     2. 如果项目在OpenHarmony社区以外尚无正式建仓，但明确是具体鸿蒙单框架APP提出的具体诉求，仍然可以成为孵化项目：
-        1. 根据具体诉求，建立三方库适配候选方案，就候选三方库建立[孵化选型报告](https://gitee.com/openharmony-tpc/docs/blob/master/tpc-governance-platform-user-guide.md)。 
-        2. 对选型报告内容进行风险评估后，[创建Issue](https://gitee.com/openharmony-tpc/docs/blob/master/tpc-governance-platform-user-guide.md), 申请成为Incubating项目。
+        1. 根据具体诉求，建立三方库适配候选方案，就候选三方库建立[孵化选型报告](https://gitcode.com/openharmony-tpc/docs/blob/master/tpc-governance-platform-user-guide.md)。 
+        2. 对选型报告内容进行风险评估后，[创建Issue](https://gitcode.com/openharmony-tpc/docs/blob/master/tpc-governance-platform-user-guide.md), 申请成为Incubating项目。
 2. **孵化评审**：TPC-SIG Lead及 垂域Commiter 将根据孵化评审申请Issue，及相关评估报告, 集体决策其是否成为 Incubating项目。决策优先依托Issue。如有未决策事项，可以上升到SIG会议上进行评审。  
 3. **OH架构评审**：TPC-SIG 相关代表（Lead代表、垂域及项目Commiter代表，各一名） 在OH 架构SIG会议中，陈述其成为OH 孵化项目的原因，并获取架构SIG的评审意见。 
 4. **孵化建仓**：对于在OH-SIG建仓项目，将按要求建立（TODO）, 建立项目。
@@ -111,11 +111,11 @@ Graduated项目被视为功能完整、性能稳定，广泛被APP实际依赖�
 
 
 1. **毕业申请**：
-    1. 如果项目在OpenHarmony社区以外已经建仓，同时没有将代码仓迁移到[OH官方代码平台](https://gitee.com/openharmony-tpc)的诉求，可以直接建立对本项目的毕业申请报告以及Issue（TODO）, 申请成为Graduated项目。 
-    2. 如果项目已在OpenHarmony[社区官方代码平台](https://gitee.com/openharmony-sig)进行孵化，并希望在继续在社区官方平台进行毕业项目治理，可以可以直接建立对本项目的毕业申请报告以及Issue（TODO）, 申请成为Graduated项目。
+    1. 如果项目在OpenHarmony社区以外已经建仓，同时没有将代码仓迁移到[OH官方代码平台](https://gitcode.com/openharmony-tpc)的诉求，可以直接建立对本项目的毕业申请报告以及Issue（TODO）, 申请成为Graduated项目。 
+    2. 如果项目已在OpenHarmony[社区官方代码平台](https://gitcode.com/openharmony-sig)进行孵化，并希望在继续在社区官方平台进行毕业项目治理，可以可以直接建立对本项目的毕业申请报告以及Issue（TODO）, 申请成为Graduated项目。
 2. **毕业评审**：TPC-SIG Lead及 垂域Commiter 将根据毕业评审申请Issue，及相关评估报告, 集体决策其是否成为Graduated项目。决策优先依托Issue。如有未决策事项，可以上升到SIG会议上进行评审。  
 3. **OH架构评审**：TPC-SIG 相关代表（Lead代表、垂域及项目Commiter代表，各一名） 在OH 架构SIG会议中，陈述其成为OH 毕业项目的原因，并获取架构SIG的评审意见。 
-4. **TPC建仓**：对于在[OH-TPC](https://gitee.com/openharmony-tpc)申请建仓项目，将按要求建立（TODO）项目。
+4. **TPC建仓**：对于在[OH-TPC](https://gitcode.com/openharmony-tpc)申请建仓项目，将按要求建立（TODO）项目。
 5. **毕业认证项目**：通过毕业评审项目，将获得毕业徽章认证（TODO），可在项目中使用。项目同时会在TPC毕业项目LandScape呈现。
 6. **毕业项目治理**：毕业项目将在TPC毕业治理看板（TODO）呈现，并进行日常治理。 
 7. **开发阶段**：参考开发指南（TODO）

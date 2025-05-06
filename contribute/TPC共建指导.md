@@ -2,7 +2,7 @@
 
 ## 简介
 
-开发者贡献一个三方库到[OpenHarmony-TPC](https://gitee.com/openharmony-tpc)的流程如下：
+开发者贡献一个三方库到[OpenHarmony-TPC](https://gitcode.com/openharmony-tpc)的流程如下：
 
 ![共建流程](../imgs/tpc_contribute_process.png)
 
@@ -17,7 +17,7 @@
   门禁是保证代码质量是否达到质量要求关键手段之一，其主要包含代码编译、静态/安全/开源检查、敏感词/copyright扫描等。  <br>
   门禁申请的主要步骤如下：
 
-  1. 在OpenHarmony-sig的[manifest仓](https://gitee.com/openharmony-sig/manifest)创建对应三方仓的xml配置文件。
+  1. 在OpenHarmony-sig的[manifest仓](https://gitcode.com/openharmony-sig/manifest)创建对应三方仓的xml配置文件。
   2. 登录[OpenHarmony数字化平台](http://ci.openharmony.cn/workbench/cicd/codecontrol/list)，在SIG管理下选择流水线申请,具体如下图所示:   <br>
     &nbsp;![门禁内容](../imgs/pipeline_process_info1.png)
     &nbsp;![门禁内容](../imgs/pipeline_process_info2.png)
@@ -25,7 +25,7 @@
     门禁所需填写的内容如上图所示，其余部分使用默认内容即可。OpenHarmony-TPC开源三方库当前预编译命令:
 
     ```shell
-    rm -rf cicd && git clone https://gitee.com/openharmony-sig/cicd.git -b tpc_compile && chmod 777 cicd/js/* && ./cicd/js/prebuild.sh ${PR_URL}
+    rm -rf cicd && git clone https://gitcode.com/openharmony-sig/cicd.git -b tpc_compile && chmod 777 cicd/js/* && ./cicd/js/prebuild.sh ${PR_URL}
     ```
 
     编译命令:

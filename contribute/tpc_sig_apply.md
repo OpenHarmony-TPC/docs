@@ -12,13 +12,13 @@ OpenHamrony-TPC用于汇集OpenHarmony系统上的开源三方库，帮助应用
 
 [TPC_SIG](https://gitee.com/openharmony/community/blob/master/sig/sig_tpc/sig_tpc_cn.md) 主要负责OpenHamrony-TPC社区治理工作，`OpenHarmony`三方库建仓需要由`TPC_SIG`进行预审且通过后才能去架构sig进行建仓评审。
 
-为了帮助开发者和用户了解项目当前所处阶段、预期的发展方向和成熟度，促进社区参与，提高透明度，通过风险控制保障项目质量和生态发展，OpenHarmony-TPC社区打造TPC项目的孵化器和优选平台(简称[TPC治理平台](https://compass.gitee.com/), TPC治理平台的注册登录以及使用可参考文档[TPC治理平台介绍](https://gitee.com/openharmony-tpc/docs/blob/master/tpc-governance-platform-user-guide.md#tpc%E6%B2%BB%E7%90%86%E5%B9%B3%E5%8F%B0))。
+为了帮助开发者和用户了解项目当前所处阶段、预期的发展方向和成熟度，促进社区参与，提高透明度，通过风险控制保障项目质量和生态发展，OpenHarmony-TPC社区打造TPC项目的孵化器和优选平台(简称[TPC治理平台](https://compass.gitee.com/), TPC治理平台的注册登录以及使用可参考文档[TPC治理平台介绍](https://gitcode.com/openharmony-tpc/docs/blob/master/tpc-governance-platform-user-guide.md#tpc%E6%B2%BB%E7%90%86%E5%B9%B3%E5%8F%B0))。
 
 在建仓预审前，开发者需先在[TPC治理平台](https://compass.gitee.com/)进行孵化报告申请以及孵化项目申请，生成完对应的报告后即可上TPC_SIG例会上进行预审。其主要步骤如下：
 
-**1.** [孵化报告申请](https://gitee.com/openharmony-tpc/docs/blob/master/tpc-governance-platform-user-guide.md#%E5%AD%B5%E5%8C%96%E9%A1%B9%E7%9B%AE%E6%8A%A5%E5%91%8A%E7%94%B3%E8%AF%B7)
+**1.** [孵化报告申请](https://gitcode.com/openharmony-tpc/docs/blob/master/tpc-governance-platform-user-guide.md#%E5%AD%B5%E5%8C%96%E9%A1%B9%E7%9B%AE%E6%8A%A5%E5%91%8A%E7%94%B3%E8%AF%B7)
 
-**2.** [孵化项目申请](https://gitee.com/openharmony-tpc/docs/blob/master/tpc-governance-platform-user-guide.md#%E5%AD%B5%E5%8C%96%E9%A1%B9%E7%9B%AE%E7%94%B3%E8%AF%B7)
+**2.** [孵化项目申请](https://gitcode.com/openharmony-tpc/docs/blob/master/tpc-governance-platform-user-guide.md#%E5%AD%B5%E5%8C%96%E9%A1%B9%E7%9B%AE%E7%94%B3%E8%AF%B7)
 
 **3.** 风险项澄清：
 
