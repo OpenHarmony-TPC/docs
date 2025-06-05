@@ -26,6 +26,7 @@ OpenHarmony-TPC由OpenHarmony知识体系工作组下属的OpenHarmony三方库S
 - [OpenHarmony-TPC开源合规规范](./contribute/rules/OpenHarmony-TPC%E5%BC%80%E6%BA%90%E5%90%88%E8%A7%84%E8%A7%84%E8%8C%83.md)
 - [OpenHarmony-TPC版本命名规则](./contribute/rules/OpenHarmony-TPC%E7%89%88%E6%9C%AC%E5%91%BD%E5%90%8D%E6%8C%87%E5%AF%BC.md)
 - [OpenHarmony-TPC漏洞治理规范](./contribute/rules/OpenHarmony-TPC%E6%BC%8F%E6%B4%9E%E6%B2%BB%E7%90%86%E8%A7%84%E8%8C%83.md)
+- [OpenHarmony-TPC项目版本发布规范](./contribute/rules/OpenHarmony-TPC项目版本发布规范.md)
 
 # 组织会议
 
