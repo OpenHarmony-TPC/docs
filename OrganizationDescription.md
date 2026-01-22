@@ -1,46 +1,45 @@
 # OpenHarmony-TPC
 
-# 介绍
+# Overview
 
-OpenHarmony-TPC（Third Party Components）用于汇集OpenHarmony系统上的开源三方库，帮助应用开发者快速开发OpenHarmony应用。
+OpenHarmony-Third Party Components (TPC) integrates open-source third-party libraries on the OpenHarmony system to help you quickly develop OpenHarmony applications.
 
-OpenHarmony-TPC由OpenHarmony知识体系工作组下属的OpenHarmony三方库SIG主导，欢迎您使用及参与贡献。
+This repository is led by the OpenHarmony third-party library SIG under the OpenHarmony knowledge system workgroup. You are welcome to use and contribute well-developed third-party libraries.
 
-# OpenHarmony-TPC 三方库
+# OpenHarmony-TPC Third-Party Library
 
-- [三方库资源汇总](https://gitcode.com/openharmony-tpc/tpc_resource)
-- [OpenHarmony三方库中心仓](https://ohpm.openharmony.cn/)
+- [Open-Source Third-Party Library Resources](https://gitee.com/openharmony-tpc/tpc_resource)
+- [OpenHarmony Third-Party Library Repository](https://ohpm.openharmony.cn/#/en/home)
 
-# 贡献OpenHarmony三方库
+# Contributing Third-Party Libraries to OpenHarmony
 
-- [创建新的三方库](./contribute/%E5%88%9B%E5%BB%BA%E4%B8%89%E6%96%B9%E5%BA%93%E5%B7%A5%E7%A8%8B%E6%8C%87%E5%AF%BC.md)
-- [移植js三方库](./contribute/adapter-guide/js%E7%A7%BB%E6%A4%8D%E9%80%82%E9%85%8D%E6%8C%87%E5%AF%BC.md)
-- [移植c/c++三方库](./contribute/adapter-guide/c_c%2B%2B%E7%A7%BB%E6%A4%8D%E9%80%82%E9%85%8D%E6%8C%87%E5%AF%BC.md)
-- [OpenHarmony三方库发布标准](./contribute/TPC%E5%8F%91%E5%B8%83%E6%A0%87%E5%87%86.md)
-- [发布OpenHarmony三方库中心仓](./contribute/ohpm%E5%8F%91%E5%B8%83%E6%8C%87%E5%AF%BC.md)
-- [贡献到Openharmony-TPC](./contribute/TPC%E5%85%B1%E5%BB%BA%E6%8C%87%E5%AF%BC.md)
+- [Creating a Third-Party Library](./contribute/creating-a-third-party-library.md)
+- [Porting a Third-Party JavaScript Library](./contribute/adapter-guide/js-porting-guide.md)
+- [Porting a Third-Party C/C++ Library](./contribute/adapter-guide/c_cpp-porting-guide.md)
+- [OpenHarmony Third-Party Library Publication Standards](./contribute/tpc-release-standard.md)
+- [Publishing a Third-Party Library](./contribute/ohpm-publication-guide.md)
+- [Contributing a Third-Party Library to OpenHarmony-TPC](./contribute/tpc-co-contribution-guide.md)
 
-# 治理规则
+# Governance Rules
 
-- [OpenHarmony-TPC 代码许可证指导](./contribute/rules/OpenHarmony-TPC代码许可证指导.md)
-- [OpenHarmony-TPC开源合规规范](./contribute/rules/OpenHarmony-TPC%E5%BC%80%E6%BA%90%E5%90%88%E8%A7%84%E8%A7%84%E8%8C%83.md)
-- [OpenHarmony-TPC版本命名规则](./contribute/rules/OpenHarmony-TPC%E7%89%88%E6%9C%AC%E5%91%BD%E5%90%8D%E6%8C%87%E5%AF%BC.md)
-- [OpenHarmony-TPC漏洞治理规范](./contribute/rules/OpenHarmony-TPC%E6%BC%8F%E6%B4%9E%E6%B2%BB%E7%90%86%E8%A7%84%E8%8C%83.md)
-- [OpenHarmony-TPC项目版本发布规范](./contribute/rules/OpenHarmony-TPC项目版本发布规范.md)
+- [OpenHarmony-TPC Code License Guide](./contribute/rules/openharmony-tpc-code-license-guide.md)
+- [OpenHarmony-TPC Open-Source Compliance Policy](./contribute/rules/openharmony-tpc-open-source-compliance-policy.md)
+- [OpenHarmony-TPC Version Naming Rules](./contribute/rules/openharmony-tpc-version-number-naming-rules.md)
+- [OpenHarmony-TPC Security Vulnerability Governance](./contribute/rules/openharmony-tpc-security-vulnerability-governance.md)
 
-# 组织会议
+# Meeting Organization
 
-- 目前视任务进度情况决定开会时间
-- 通过邮件申报议题(邮件列表暂未完善，请先发送至xxx)
+- The meeting time is determined based on the task progress.
+- Submit a topic by email. (The email list is incomplete. Please send it to xxx first.)
 
 # Committer
 
 - [@MaDiXin](https://gitee.com/MaDiXin)
 - [@xiafeng_xf_admin](https://gitee.com/xiafeng_xf_admin)
-- [@金永生](https://gitee.com/Cruise2019)
+- [@Jin Yongsheng](https://gitee.com/Cruise2019)
 - [@zeeman_wang](https://gitee.com/zeeman_wang)
 
-# 社区交流
+# Community Communication
 
-- 微信群：待补充
-- 邮件列表: 待补充
+- WeChat group: to be supplemented
+- Email list: to be supplemented

@@ -10,7 +10,7 @@
 
 ## OpenHarmony-sig建仓
 
-[sig 建仓说明](./tpc_sig_apply.md)
+[sig 建仓说明](./TPC建仓申请.md)
 
 ## 门禁配置
 
@@ -47,11 +47,11 @@
 - 孵化预审 <br>
   孵化预审会议定在每周二上午，孵化预审的步骤：
   1. [申请议题](https://gitee.com/openharmony/community/blob/master/zh/sig_governance.md#232-%E7%94%B3%E8%AF%B7%E8%B4%A8%E9%87%8Fsig%E5%AD%B5%E5%8C%96%E5%87%86%E5%87%BA%E8%AF%84%E5%AE%A1)。每次议题需要在上一周周日前申报完。
-  2. 申请完议题后需准备好预审材料(其中需要注意当时建仓时是否有遗留问题，此次评审需要保证之前的预留问题已解决)，[预审材料模板](https://gitee.com/openharmony/community/blob/master/sig/sig_architecture/meetings/repository_review_template.pptx)
+  2. 申请完议题后需准备好预审材料(其中需要注意当时建仓时是否有遗留问题，此次评审需要保证之前的预留问题已解决)，[预审材料模板](https://gitcode.com/openharmony/community/blob/master/sig/sig_architecture/meetings/repository_review_template.pptx)
 - 准出评审 <br>
   孵化预审通过后，需要申请质量SIG孵化准出评审，该会议定在每周二下午。
   1. [申请议题](https://gitee.com/openharmony/community/blob/master/zh/sig_governance.md#23-%E4%BB%93%E5%BA%93%E5%AD%B5%E5%8C%96%E5%87%86%E5%87%BA)。
-  2. 参考[准出标准](https://gitee.com/openharmony/community/blob/master/sig/sig_qa/guidance_for_incubation_project_graduation_cn.md#sig%E5%AD%B5%E5%8C%96%E9%A1%B9%E7%9B%AE%E6%AF%95%E4%B8%9A%E8%AF%84%E5%AE%A1%E6%A3%80%E6%9F%A5%E9%A1%B9)准备孵化准出材料。
+  2. 参考[准出标准](https://gitcode.com/openharmony/community/blob/master/sig/sig_qa/guidance_for_incubation_project_graduation_cn.md#sig%E5%AD%B5%E5%8C%96%E9%A1%B9%E7%9B%AE%E6%AF%95%E4%B8%9A%E8%AF%84%E5%AE%A1%E6%A3%80%E6%9F%A5%E9%A1%B9)准备孵化准出材料。
   3. 涉及`代码检查报告`、`OAT扫描报告`、`Foss license扫描报告`、`资料规范性扫描报告`、`漏洞扫描报告`、`病毒扫描报告`、`XTS测试报告`等优先通过OpenHarmony数字化平台的孵化准出流程中获取，如若获取失败在通过其他方法获取。
 
 - CI 平台孵化准出申请 <br>
