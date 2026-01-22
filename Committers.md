@@ -1,83 +1,83 @@
-## OpenHarmony TPC垂域committer列表
-| 技术域 | 姓名 | 共建单位 | 账号 |
+## List of OpenHarmony TPC Committers
+| Technology Area| Name| Co-Contributor| Account|
 | :----: | :----: | :----: | :----: |
-| UI（UI） | 夏峰 | 华为 | [@xiafeng_xf_admin](https://gitee.com/xiafeng_xf_admin) |
-| UI（UI） | 余香鑫 | 中软国际 | [@yuxiangxin](https://gitee.com/yuxiangxin) |
-| UI（UI） | 潘宏熙 | 中软国际 | [@phx1986](https://gitee.com/phx1986) |
-| UI（UI） | 李雨溪 | 深开鸿 | [@liyuxi0117](https://gitee.com/liyuxi0117) |
-| UI（UI） | 张梦寒 | 深开鸿 | [@zhangmh1819](https://gitee.com/zhangmh1819) |
-| UI（UI） | 庞伟 | 鸿湖万联 | [@paworcn](https://gitee.com/paworcn) |
-| UI（UI） | 徐建国 | 润开鸿 | [@jianguo888](https://gitee.com/jianguo888) |
-| UI（UI） | 张函 | 开鸿智谷 | [@zhanghan](https://gitee.com/zhanghan) |
-| UI（UI） | 喻超 | 诚迈科技 | [@hiyuchao](https://gitee.com/hiyuchao) |
-| RN框架（React Native） | 潘锦玲 | 华为 | [@jack_l_pan](https://gitee.com/jack_l_pan) |
-| RN框架（React Native） | 赵海强 | 工商银行 | [@seakop](https://gitee.com/seakop) |
-| Flutter框架（Flutter） | 李辉  | 华为 | [@lihui868](https://gitee.com/lihui868) |
-| Flutter框架（Flutter） | 钟铭锋 | 华为 | [@gxzmf](https://gitee.com/gxzmf) |
-| Flutter框架（Flutter） | 王小平 | 华为 | [@landor-wang](https://gitee.com/landor-wang) |
-| Flutter框架（Flutter） | 陈更 | 华为 | [@geng-chen-4000](https://gitee.com/geng-chen-4000) |
-| Flutter框架（Flutter） | 赵航 | 华为 | [@peaceful_black](https://gitee.com/peaceful_black) |
-| Flutter框架（Flutter） | 朱正军 | 开鸿智谷 | [@zjzhu](https://gitee.com/zjzhu) |
-| Flutter框架（Flutter） | 胡康 | 鸿湖万联 | [@conner_hu](https://gitee.com/conner_hu) |
-| Flutter框架（Flutter） | 王清 | 深开鸿 | [@wangqingkaihong](https://gitee.com/wangqingkaihong) |
-| Flutter框架（Flutter） | 石悌君 | 深开鸿 | [@shitijun](https://gitee.com/shitijun) |
-| Flutter框架（Flutter） | 陈和鑫 | 润开鸿 | [@chuckYun](https://gitee.com/chuckYun) |
-| 动画（Animation） | 夏峰 | 华为 | [@xiafeng_xf_admin](https://gitee.com/xiafeng_xf_admin) |
-| 网络及协议（Networking&Protocol） | 马迪欣 | 华为 | [@MaDiXin](https://gitee.com/MaDiXin) |
-| 网络及协议（Networking&Protocol） | 徐晓远 | 中软国际 | [@xuxiaoyuan94](https://gitee.com/xuxiaoyuan94) |
-| 网络及协议（Networking&Protocol） | 邱云 | 中软国际 | [@cloudhos](https://gitee.com/cloudhos) |
-| 网络及协议（Networking&Protocol） | 石悌君 | 深开鸿 | [@shitijun](https://gitee.com/shitijun) |
-| 网络及协议（Networking&Protocol） | 李涛 | 深开鸿 | [@li-tao116](https://gitee.com/li-tao116) |
-| 网络及协议（Networking&Protocol） | 赵迎力 | 鸿湖万联 | [@ylzhaon](https://gitee.com/ylzhaon) |
-| 网络及协议（Networking&Protocol） | 张志成 | 诚迈科技 | [@zhangzhicheng007](https://gitee.com/zhangzhicheng007) |
-| 网络及协议（Networking&Protocol） | 巫进 | 诚迈科技 | [@wujin1989](https://gitee.com/wujin1989) |
-| 网络及协议（Networking&Protocol） | 周小铜 | 开鸿智谷 | [@xiaotongmayun](https://gitee.com/xiaotongmayun) |
-| 网络及协议（Networking&Protocol） | 郝家雨 | 论客 | [@tdpulse](https://gitee.com/tdpulse) |
-| 网络及协议（Networking&Protocol） | 许潜谋 | 论客 | [@mouqx](https://gitee.com/mouqx) |
-| 网络及协议（Networking&Protocol） | 罗文康 | 论客 | [@vanish136_admin](https://gitee.com/vanish136_admin) |
-| 网络及协议（Networking&Protocol） | 汤立镇 | 润开鸿 | [@tang-lizhen](https://gitee.com/tang-lizhen) |
-| 加解密（Encryption） | 夏峰 | 华为 | [@xiafeng_xf_admin](https://gitee.com/xiafeng_xf_admin) |
-| 加解密（Encryption） | 钱勇 | 润开鸿 | [@qycoder](https://gitee.com/qycoder) |
-| 数据库（Database） | 夏峰 | 华为 | [@xiafeng_xf_admin](https://gitee.com/xiafeng_xf_admin) |
-| 数据库（Database） | 王石 | 深开鸿 | [@wshikh](https://gitee.com/wshikh) |
-| 数据库（Database） | 覃贞庆 | 深开鸿 | [@qin-zhenqing](https://gitee.com/qin-zhenqing) |
-| 数据库（Database） | 梁皓 | 鸿湖万联 | [@hao-liang](https://gitee.com/hao-liang) |
-| 文件及解析（Files&Parsing） | 夏峰 | 华为 | [@xiafeng_xf_admin](https://gitee.com/xiafeng_xf_admin) |
-| 多媒体（Media） | 潘锦玲 | 华为 | [@jack_l_pan](https://gitee.com/jack_l_pan) |
-| 多媒体（Media） | 孙炼 | 深开鸿 | [@kaihongsunlian](https://gitee.com/kaihongsunlian) |
-| 多媒体（Media） | 董伟 | 深开鸿 | [@kaihongsunlian](https://gitee.com/kaihongsunlian) |
-| 多媒体（Media） | 陈浩 | 诚迈科技 | [@rvalue](https://gitee.com/rvalue) |
-| 多媒体（Media） | 方茂松 | 开鸿智谷 | [@fangms](https://gitee.com/fangms) |
-| 多媒体（Media） | 颜晨阳 | 鸿湖万联 | [@cyyanl](https://gitee.com/cyyanl) |
-| 多媒体（Media） | 陈卓 | 润开鸿 | [@chen-zhuo123](https://gitee.com/chen-zhuo123) |
-| 图片（Image） | 马迪欣 | 华为 | [@MaDiXin](https://gitee.com/MaDiXin) |
-| 图片（Image） | 陈迅 | 深开鸿 | [@chenxun074](https://gitee.com/chenxun074) |
-| 图片（Image） | 汪永利 | 诚迈科技 | [@OHDeveloper](https://gitee.com/OHDeveloper) |
-| 图片（Image） | 吴非 | 润开鸿 | [@isaac_wu](https://gitee.com/isaac_wu) |
-| 图形（Graphics）  | 马迪欣 | 华为 | [@MaDiXin](https://gitee.com/MaDiXin) |
-| 图形（Graphics）  | 陈迅 | 深开鸿 | [@chenxun074](https://gitee.com/chenxun074) |
-| 图形（Graphics）  | 汪永利 | 诚迈科技 | [@OHDeveloper](https://gitee.com/OHDeveloper) |
-| 图形（Graphics）  | 夏文玉 | 开鸿智谷 | [@lex_xia](https://gitee.com/lex_xia) |
-| 人工智能（AI） | 邱宇民 | 开鸿智谷 | [@qiuyumin](https://gitee.com/qiuyumin) |
-| 人工智能（AI） | 陈金超 | 鸿湖万联 | [@chenjinchao](https://gitee.com/chenjinchao) |
-| 人工智能（AI） | 江挺 | 诚迈科技 | [@Gangti](https://gitee.com/Gangti) |
-| 人工智能（AI） | 杨清华 | 诚迈科技 | [@qinghua2024](https://gitee.com/qinghua2024) |
-| 人工智能（AI） | 孙炼 | 深开鸿 | [@kaihongsunlian](https://gitee.com/kaihongsunlian) |
-| 人工智能（AI） | 戴浚文 | 广东九联开鸿 | [@epicmyth](https://gitee.com/epicmyth) |
-| 人工智能（AI） | 马迪欣 | 华为 | [@MaDiXin](https://gitee.com/MaDiXin) |
-| 工具（Tools） | 夏峰 | 华为 | [@xiafeng_xf_admin](https://gitee.com/xiafeng_xf_admin) |
-| 工具（Tools） | 李涛 | 深开鸿 | [@li-tao116](https://gitee.com/li-tao116) |
-| 工具（Tools） | 苟晶晶 | 深开鸿 | [@gou-jingjing](https://gitee.com/gou-jingjing) |
-| 工具（Tools） | 戴研 | 中科院软件所 | [@d1124](https://gitee.com/d1124) |
-| 工具（Tools） | 耿介夫 | 工商银行 | [@jeff-geng](https://gitee.com/jeff-geng) |
-| 工具（Tools） | 缪柳 | 润开鸿 | [@twinsmiao](https://gitee.com/twinsmiao) |
-| 数学及算法（Math&Algorithm） | 马迪欣 | 华为 | [@MaDiXin](https://gitee.com/MaDiXin) |
-| 架构及模式（Architecture&Patterns） | 张黎椿 | 鸿湖万联 | [@zhanglichun2020](https://gitee.com/zhanglichun2020) |
-| 架构及模式（Architecture&Patterns） | 孙炼 | 深开鸿 | [@kaihongsunlian](https://gitee.com/kaihongsunlian) |
-| 架构及模式（Architecture&Patterns） | 马迪欣 | 华为 | [@MaDiXin](https://gitee.com/MaDiXin) |
-| 日志及调试（Logging&Debugging） | 马迪欣 | 华为 | [@MaDiXin](https://gitee.com/MaDiXin) |
-| 日志及调试（Logging&Debugging） | 胡瑞涛 | 深开鸿 | [@hu-ruitao](https://gitee.com/hu-ruitao) |
-| 日志及调试（Logging&Debugging） | 苟晶晶 | 深开鸿 | [@gou-jingjing](https://gitee.com/gou-jingjing) |
-| 日志及调试（Logging&Debugging） | 王枫 | 中科院软件所 | [@v11985](https://gitee.com/v11985) |
-| 日志及调试（Logging&Debugging） | 贾文洋 | 中科院软件所 | [@wenyang-gitee](https://gitee.com/wenyang-gitee) |
-| 辅助实用（Utility） | 马迪欣 | 华为 | [@MaDiXin](https://gitee.com/MaDiXin) |
+| UI| Xia Feng| Huawei| [@xiafeng_xf_admin](https://gitee.com/xiafeng_xf_admin) |
+| UI| Yu Xiangxin| Chinasoft International| [@yuxiangxin](https://gitee.com/yuxiangxin) |
+| UI| Pan Hongxi| Chinasoft International| [@phx1986](https://gitee.com/phx1986) |
+| UI| Li Yuxi| Shenzhen Kaihong| [@liyuxi0117](https://gitee.com/liyuxi0117) |
+| UI| Zhang Menghan| Shenzhen Kaihong| [@zhangmh1819](https://gitee.com/zhangmh1819) |
+| UI| Pang Wei| SwanLink| [@paworcn](https://gitee.com/paworcn) |
+| UI| Xu Jianguo| Runkaihong| [@jianguo888](https://gitee.com/jianguo888) |
+| UI| Zhang Han| OpenValley| [@zhanghan](https://gitee.com/zhanghan) |
+| UI| Yu Chao| ArcherMind Technology| [@hiyuchao](https://gitee.com/hiyuchao) |
+| React Native| Pan Jinling| Huawei| [@jack_l_pan](https://gitee.com/jack_l_pan) |
+| React Native| Zhao Haiqiang| ICBC| [@seakop](https://gitee.com/seakop) |
+| Flutter| Li Hui | Huawei| [@lihui868](https://gitee.com/lihui868) |
+| Flutter| Zhong Mingfeng| Huawei| [@gxzmf](https://gitee.com/gxzmf) |
+| Flutter| Wang Xiaoping| Huawei| [@landor-wang](https://gitee.com/landor-wang) |
+| Flutter| Chen Geng| Huawei| [@geng-chen-4000](https://gitee.com/geng-chen-4000) |
+| Flutter| Zhao Hang| Huawei| [@peaceful_black](https://gitee.com/peaceful_black) |
+| Flutter| Zhu Zhengjun| OpenValley| [@zjzhu](https://gitee.com/zjzhu) |
+| Flutter| Hu Kang| SwanLink| [@conner_hu](https://gitee.com/conner_hu) |
+| Flutter| Wang Qing| Shenzhen Kaihong| [@wangqingkaihong](https://gitee.com/wangqingkaihong) |
+| Flutter| Shi Tijun| Shenzhen Kaihong| [@shitijun](https://gitee.com/shitijun) |
+| Flutter| Chen Hexin| Runkaihong| [@chuckYun](https://gitee.com/chuckYun) |
+| Animation| Xia Feng| Huawei| [@xiafeng_xf_admin](https://gitee.com/xiafeng_xf_admin) |
+| Networking & Protocol| Ma Dixin| Huawei| [@MaDiXin](https://gitee.com/MaDiXin) |
+| Networking & Protocol| Xu Xiaoyuan| Chinasoft International| [@xuxiaoyuan94](https://gitee.com/xuxiaoyuan94) |
+| Networking & Protocol| Qiu Yun| Chinasoft International| [@cloudhos](https://gitee.com/cloudhos) |
+| Networking & Protocol| Shi Tijun| Shenzhen Kaihong| [@shitijun](https://gitee.com/shitijun) |
+| Networking & Protocol| Li Tao| Shenzhen Kaihong| [@li-tao116](https://gitee.com/li-tao116) |
+| Networking & Protocol| Zhao Yingli| SwanLink| [@ylzhaon](https://gitee.com/ylzhaon) |
+| Networking & Protocol| Zhang Zhicheng| ArcherMind Technology| [@zhangzhicheng007](https://gitee.com/zhangzhicheng007) |
+| Networking & Protocol| Wu Jin| ArcherMind Technology| [@wujin1989](https://gitee.com/wujin1989) |
+| Networking & Protocol| Zhou Xiaotong| OpenValley| [@xiaotongmayun](https://gitee.com/xiaotongmayun) |
+| Networking & Protocol| Hao Jiayu| Coremail| [@tdpulse](https://gitee.com/tdpulse) |
+| Networking & Protocol| Xu Qianmou| Coremail| [@mouqx](https://gitee.com/mouqx) |
+| Networking & Protocol| Luo Wenkang| Coremail| [@vanish136_admin](https://gitee.com/vanish136_admin) |
+| Networking & Protocol| Tang Lizhen| Runkaihong| [@tang-lizhen](https://gitee.com/tang-lizhen) |
+| Encryption| Xia Feng| Huawei| [@xiafeng_xf_admin](https://gitee.com/xiafeng_xf_admin) |
+| Encryption| Qian Yong| Runkaihong| [@qycoder](https://gitee.com/qycoder) |
+| Database| Xia Feng| Huawei| [@xiafeng_xf_admin](https://gitee.com/xiafeng_xf_admin) |
+| Database| Wang Shi| Shenzhen Kaihong| [@wshikh](https://gitee.com/wshikh) |
+| Database| Qin Zhenqing| Shenzhen Kaihong| [@qin-zhenqing](https://gitee.com/qin-zhenqing) |
+| Database| Liang Hao| SwanLink| [@hao-liang](https://gitee.com/hao-liang) |
+| Files & Parsing| Xia Feng| Huawei| [@xiafeng_xf_admin](https://gitee.com/xiafeng_xf_admin) |
+| Media| Pan Jinling| Huawei| [@jack_l_pan](https://gitee.com/jack_l_pan) |
+| Media| Sun Lian| Shenzhen Kaihong| [@kaihongsunlian](https://gitee.com/kaihongsunlian) |
+| Media| Dong Wei| Shenzhen Kaihong| [@kaihongsunlian](https://gitee.com/kaihongsunlian) |
+| Media| Chen Hao| ArcherMind Technology| [@rvalue](https://gitee.com/rvalue) |
+| Media| Fang Maosong| OpenValley| [@fangms](https://gitee.com/fangms) |
+| Media| Yan Chenyang| SwanLink| [@cyyanl](https://gitee.com/cyyanl) |
+| Media| Chen Zhuo| Runkaihong| [@chen-zhuo123](https://gitee.com/chen-zhuo123) |
+| Image| Ma Dixin| Huawei| [@MaDiXin](https://gitee.com/MaDiXin) |
+| Image| Chen Xun| Shenzhen Kaihong| [@chenxun074](https://gitee.com/chenxun074) |
+| Image| Wang Yongli| ArcherMind Technology| [@OHDeveloper](https://gitee.com/OHDeveloper) |
+| Image| Wu Fei| Runkaihong| [@isaac_wu](https://gitee.com/isaac_wu) |
+| Graphics | Ma Dixin| Huawei| [@MaDiXin](https://gitee.com/MaDiXin) |
+| Graphics | Chen Xun| Shenzhen Kaihong| [@chenxun074](https://gitee.com/chenxun074) |
+| Graphics | Wang Yongli| ArcherMind Technology| [@OHDeveloper](https://gitee.com/OHDeveloper) |
+| Graphics | Xia Wenyu| OpenValley| [@lex_xia](https://gitee.com/lex_xia) |
+| AI| Qiu Yumin| OpenValley| [@qiuyumin](https://gitee.com/qiuyumin) |
+| AI| Chen Jinchao| SwanLink| [@chenjinchao](https://gitee.com/chenjinchao) |
+| AI| Jiang Ting| ArcherMind Technology| [@Gangti](https://gitee.com/Gangti) |
+| AI| Yang Qinghua| ArcherMind Technology| [@qinghua2024](https://gitee.com/qinghua2024) |
+| AI| Sun Lian| Shenzhen Kaihong| [@kaihongsunlian](https://gitee.com/kaihongsunlian) |
+| AI| Dai Junwen| Unionman Kaihong| [@epicmyth](https://gitee.com/epicmyth) |
+| AI| Ma Dixin| Huawei| [@MaDiXin](https://gitee.com/MaDiXin) |
+| Tools| Xia Feng| Huawei| [@xiafeng_xf_admin](https://gitee.com/xiafeng_xf_admin) |
+| Tools| Li Tao| Shenzhen Kaihong| [@li-tao116](https://gitee.com/li-tao116) |
+| Tools| Gou Jingjing| Shenzhen Kaihong| [@gou-jingjing](https://gitee.com/gou-jingjing) |
+| Tools| Dai Yan| Institute of Software, CAS| [@d1124](https://gitee.com/d1124) |
+| Tools| Geng Jiefu| ICBC| [@jeff-geng](https://gitee.com/jeff-geng) |
+| Tools| Miao Liu| Runkaihong| [@twinsmiao](https://gitee.com/twinsmiao) |
+| Math & Algorithm| Ma Dixin| Huawei| [@MaDiXin](https://gitee.com/MaDiXin) |
+| Architecture & Patterns| Zhang Lichun| SwanLink| [@zhanglichun2020](https://gitee.com/zhanglichun2020) |
+| Architecture & Patterns| Sun Lian| Shenzhen Kaihong| [@kaihongsunlian](https://gitee.com/kaihongsunlian) |
+| Architecture & Patterns| Ma Dixin| Huawei| [@MaDiXin](https://gitee.com/MaDiXin) |
+| Logging & Debugging| Ma Dixin| Huawei| [@MaDiXin](https://gitee.com/MaDiXin) |
+| Logging & Debugging| Hu Ruitao| Shenzhen Kaihong| [@hu-ruitao](https://gitee.com/hu-ruitao) |
+| Logging & Debugging| Gou Jingjing| Shenzhen Kaihong| [@gou-jingjing](https://gitee.com/gou-jingjing) |
+| Logging & Debugging| Wang Feng| Institute of Software, CAS| [@v11985](https://gitee.com/v11985) |
+| Logging & Debugging| Jia Wenyang| Institute of Software, CAS| [@wenyang-gitee](https://gitee.com/wenyang-gitee) |
+| Utility| Ma Dixin| Huawei| [@MaDiXin](https://gitee.com/MaDiXin) |

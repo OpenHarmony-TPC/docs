@@ -1,212 +1,212 @@
-# 背景介绍
-为了构建OpenHarmony 北向应用三方库的可持续发展生态，持续发掘和孵化具备发展潜力的 TPC（Third Party Component以下简称TPC）项目及其团队，OpenHarmony社区打造TPC项目的孵化器和优选平台，为开发者项目发展和社区管理提供治理方案和工程方案的辅导和支撑，整体框架见图1。当前平台原型和部分特性逐步开放使用，该文档用于相关操作说明。
+# Background
+To build a sustainable ecosystem for third-party libraries of OpenHarmony applications, and continuously explore and incubate Third Party Component (TPC) projects and their teams with development potential, the OpenHarmony community builds an incubator and preferred platform for TPC projects, providing governance and engineering guidance and support for project development and community management. Currently, the platform prototype and some features are gradually open for use. This document is used to describe related operations. The figure below shows the overall framework.
 
 <p align="center">
-  <img src="./imgs/tpc-goverance-frawork.png" alt="Description" width="600"/>
+  <img src="./imgs/tpc-goverance-frawork_en.png" alt="Description" width="600"/>
 </p>
 
-<p align="center">图1 TPC治理整体框架</p>
+<p align="center">Figure 1 TPC governance framework<p>
 
-# TPC治理流程与规则
-TPC项目治理旨在帮助开发者和用户了解项目当前所处阶段、预期的发展方向和成熟度，促进社区参与，提高透明度，通过风险控制保障项目质量和生态发展。根据TPC在鸿蒙应用中的采用规模、开源项目的健康度，我们将TPC项目按成熟度分为三个级别：沙箱项目（Sandbox）、孵化项目（Incubating）、毕业项目（Graduated）。TPC治理对不同阶段项目针对性设计策略：
-- **沙箱项目**处于技术验证阶段，还未被鸿蒙应用实际依赖，我们鼓励项目获得及时的技术验证和开发者的贡献反馈， 判断其成为OpenHarmoy TPC生态的可能性；
-- **孵化项目**已经被部分鸿蒙应用实际依赖使用，并有稳定的贡献者群体，通过成为孵化项目及时得到市场反馈和贡献者的持续贡献，增加鸿蒙应用对其采用量、扩大社区规模、提高项目质量和稳定性；
-- **毕业项目**被视为功能完整、性能稳定，广泛被鸿蒙应用实际依赖使用，并有稳定的、较多的贡献者群体。对毕业项目的持续治理也将帮助其保持技术领先地位， 持续增加用户和贡献者、确保项目的稳定性和可持续性，推动整个 TPC 生态系统的发展。
-## TPC治理流程
-TCP治理针对不同成熟度项目涉及主要角色相同，治理活动包含TPC SIG Leader、TPC TAG(Technical Advisory Group)、TPC 垂域 Commiter和TPC 项目 Commiter等角色，不同角色具备不同定义和职责：
-- **TPC SIG Leader**： TPC SIG的治理团队，负责所有TPC项目的技术方向、成熟度级别审核和项目健康监督。
-- **TPC TAG**：TAG（Technical Advisory Group）是指具有特定TPC知识领域的专家组成的小组，就TPC-SIG中具体的项目给出技术指导和咨询意见。
-- **TPC 垂域Commiter**：某一技术垂域的Commiter，具有相关技术垂域项目的管理权限。
-- **TPC 项目Commiter**：某一项目的Commiter，具有相关项目的管理权限。
+# TPC Governance Process and Rules
+TPC project governance aims to help developers and users understand the current phase, expected development direction, and project maturity, promote community participation, improve transparency, and ensure project quality and ecosystem development through risk control. Based on the use scale of TPC in the HarmonyOS applications and the health of open source projects, TPC projects are classified into three levels by maturity: Sandbox, Incubating, and Graduated. TPC governance policies are designed for projects in different phases:
+- **Sandbox project** is in the technical verification phase and has not been depended on by HarmonyOS applications. We encourage timely technical verification and developer contribution feedback to determine whether the project can be merged into the OpenHarmony TPC ecosystem.
+- **Incubating project** has been used by some HarmonyOS applications and has a stable group of contributors. An incubating project can obtain market feedback and continuous contributions in a timely manner, increase the usage by HarmonyOS applications, expand the community scale, and improve project quality and stability.
+- **Graduated project** has complete functions and stable performance. It is widely used by HarmonyOS applications and has a stable and large contributor group. Continuous governance of the graduated project can maintain its technological leadership, increase the number of users and contributors, ensure the project stability and sustainability, and promote the development of the entire TPC ecosystem.
+## TPC Governance Process
+TCP governance involves TPC SIG leaders, TPC Technical Advisory Group (TAG), TPC domain committers, and TPC project committers. Definitions and responsibilities vary based on the role.
+- **TPC SIG leader**: TPC SIG governance team, which is responsible for reviewing the technical direction and maturity level of all TPC projects and supervising the project health.
+- **TPC TAG**: a group of experts with specific TPC knowledge fields. It provides technical guidance and advice on specific items in TPC-SIG.
+- **TPC domain committer**: committer of a technical domain, who has the permission to manage related technical projects.
+- **TPC project committer**: project committer who has the permission to manage related projects.
 
-不同角色在项目选型、沙箱、孵化、毕业等阶段承担申请、评审、建仓、开发等职责并享有对应的项目管理权限，TPC治理平台面向以上用户和场景提供工作流程支持。**关于OpenHarmony社区TPC治理的具体细则可查阅[《OpenHarmony TPC 治理 Charter》](./tpc-governance-charter.md)**。
+With corresponding project management permissions, different roles are responsible for application, review, repository creation, and development in the project selection, sandbox, incubation, and graduation phases. The TPC governance platform provides workflow support for the preceding users and scenarios. **For details about TPC governance in the OpenHarmony community, see [OpenHarmony TPC Governance Charter](./tpc-governance-charter.md).**
 
-## TPC治理指标字典
-TPC项目治理目的在于确保TPC项目的合法性、合规性和质量，旨在降低项目风险并提升整体技术生态。围绕**基本信息**、**合法合规**、**技术生态**、**生命周期**和**网络安全**五个维度，通过检查许可证、兼容性、依赖源码获取性、社区活跃度、代码质量、版本生命周期、网络安全等方面，保证软件选择符合法律要求、避免潜在风险，并提高系统的可维护性和安全性，建立健康的软件生态，推动项目成功和持续发展。  
-在TPC治理指标字典中，通常包含指标名称、维度、重要性、风险是否必须澄清、指标意义和评分规则等条目，其中***风险是否必须澄清***项需重点关注，其表示如项目在相应指标上出现风险告警（TPC治理平台项目报告会自动提示），是否要求申请人必须对告警项进行澄清并由相关责任人确认（通常为TPC SIG Leader和垂域Committer），澄清要求为是的项目须所有风险已澄清并确认才可进入下一阶段。***指标意义***中通常包含**规则**和**建议**两类要求并以方括号对两类内容进行区分，其中规则类为必须遵从，建议类为最佳实践建议遵从。
+## TPC Governance Indicator Dictionary
+The purpose of TPC project governance is to ensure the legitimacy, compliance, and quality of TPC projects, reduce project risks, and improve the overall technology ecosystem. Check the license, compatibility, availability of dependent source code, community activeness, code quality, version lifecycle, and cyber security from five dimensions: **basic information**, **legal compliance**, **technology ecosystem**, **lifecycle**, and **cyber security** to ensure that software selection complies with legal requirements, avoid potential risks, improve system maintainability and security, establish a healthy software ecosystem, and promote project success and sustainable development. 
+The TPC governance indicator dictionary contains items such as the indicator name, dimension, importance, risk clarification, indicator meaning, and scoring rules. Pay special attention to the ***risk clarification*** item, which indicates whether the applicant is required to clarify the risk item and confirm it with related owners (usually the TPC SIG leader and domain committer) if a risk alarm occurs on the corresponding indicator (reported by the TPC governance platform). If the value is **yes**, the project can enter the next phase only after all risks are clarified and confirmed. The ***meaning*** item contains two types of requirements, **rules** and **suggestions**, which are distinguished using square brackets. The **rules** item indicates the requirement that must be complied with, and the **suggestions** item indicates the best practice recommended to be complied with.
 
-### 孵化项目指标字典
-**孵化项目**阶段涉及检查项及评分规则见下表：
-| **维度** | **指标名称** | **重要性** | **风险是否必须澄清** | **指标意义** | **检查/评分规则** |
+### Incubating Project
+The following table lists the check items and scoring rules.
+| **Dimension**| **Indicator**| **Importance**| **Risk Clarification**| **Meaning**| **Check/Scoring Rules**|
 |------|------|------|------|------|------|
-| 基本信息 | 适配仓库命名 | 低 | N/A | 仓库名需满足社区要求以便统一管理<br>【规则】<br>1. 仓库命名统一为ohos_软件名称，其中软件名称和其官网保持一致；<br>2. 禁止以软件的子模块作为软件名； | 不设置评分，仅检查是否满足。 |
-| 基本信息 | 官方网址 | 低 | N/A | 引入软件官方网址<br>【规则】<br>1. 提供引入软件官方网址，无正式官网则提供主流代码托管商（github、gitee等）对应项目托管地址； | 不设置评分，仅检查是否满足。 |
-| 基本信息 | 源码地址 | 低 | N/A | 引入软件官方源码下载地址<br>【规则】<br>1.. 提供引入软件版本的官方源代码包下载地址，保证可溯源； | 不设置评分，仅检查是否满足。 |
-| 网络安全 | 二进制制品 | 高 | 是 | 引入软件源码仓库是否包含二进制制品<br>【建议】<br>不建议二进制引入，应从源码构建。如必要引入须在TPC SIG决策，并提供构建指导； | 设置评分。满足10分，不满足0分。 |
-| 生命周期 | 软件功能归一 | 高 | 是 | 同功能软件只在OpenHarmony及TPC中引入一款<br>【规则】<br>1. 主动选型开源软件与被动依赖开源软件同功能软件只在OpenHarmony及TPC中引入一款，避免重复引入； | 不设置评分，仅检查是否满足。 |
-| 合法合规 | 许可证包含 | 高 | 是 | 引入软件许可证合规性检查<br>【规则】<br>1. 禁止选用无许可证、许可证不是开源促进会OSI批准的开源许可证的软件；<br>【建议】<br>1. 选择软件本身许可证（含项目级和文件级）及其依赖软件许可证均为宽松类型许可证的软件；<br>2. 项目的所有源码包含许可头与版权声明； | 设置评分。许可证是OSI批准的，且宽松型许可证10分，弱宽松型许可证8分，非宽松型许可证6分；无项目级许可证或许可证不是OSI批准的开源许可证0分； |
-| 合法合规 | DCO | 中 | 否 | 引入软件代码提交者原创性声明签署检查<br>【建议】<br>1. 项目的提交者应签署DCO; | 设置评分。项目所有贡献者签署DCO 10分，部分签署8分，无人签署6分。 |
-| 合法合规 | 许可证兼容性 | 高 | 是 | 引入软件许可证兼容性检查<br>【规则】<br>1. 禁止引入项目级、文件级License存在兼容性问题的软件及版本 | 设置评分。引入软件项目级、文件级许可证存在兼容性问题0分，无兼容性问题10分。 |
-| 技术生态 | 依赖可获得 | 高 | 是 | 引入软件依赖源码可获得检查<br>【规则】<br>1. 项目依赖的库必须是开源软件，可公开获得。 | 设置评分。引入软件依赖的库是开源软件10分，依赖软件非开源软件0分。 |
-| 技术生态 | 代码维护 | 高 | 否 | 社区活跃度及是否活跃维护检查<br>【规则】<br>1. 选用成熟期（代码更新活跃，定期发布）或成长期（代码更新活跃，频繁发布）的软件，禁止选用处于衰退期（代码无更新或无新版本发布）的软件； | 设置评分。采用OSS-Compass最近一年活跃度模型平均得分，得分范围0-10分。|
-| 技术生态 | 适配方式 | 高 | 是 | OH TPC适配方式及引入成本评估。<br>【建议】<br>优先采用“JS/TS适配”、“C/C++库移植”方式引入TPC软件；不建议采用“仅作为实现参考”、“Java库重写”方式引入； | 设置评分。JS/TS适配 10分，C/C++库移植 10分，仅作为实现参考8分，Java库重写 6分。 |
-| 技术生态 | 社区支撑 | 高 | 否 | 社区服务与支撑检查<br>【建议】<br>1. 社区无明确版本计划，有效bug、PR半年以上未响应不建议选用； | 设置评分。采用OSS-Compass最近一年社区服务与支撑模型平均得分，得分范围0-10分。 |
-| 生命周期 | 版本生命周期 | 高 | 是 | 检查引入软件版本社区维护生命周期是否结束<br>【建议】<br>1. 优先选择2年以内发布的版本（以评审节点计算）；<br>2. 社区已经EOL的版本，不建议引入； | 设置评分。最近2年内有版本发布10分，版本发布超过2年6分，没有发布任何版本4分，仓库已归档0分。 | 
-| 网络安全 | 安全漏洞 | 高 | 是 | 检查引入软件及依赖源码是否有公开未修复漏洞<br>【规则】<br>1. 禁止选用含非误报病毒告警的软件（含被动依赖软件）；<br>2. 禁止选用含已知未修复漏洞软件； | 设置评分。无公开未修复漏洞10分，有公开未修复漏洞0分； |
-| 网络安全 | 漏洞响应机制 | 高 | 否 | 引入软件漏洞响应机制检查<br>【规则】<br>1. 选用开源软件必须有漏洞反馈与修复跟踪管理机制； | 设置评分。检查漏洞响应链接（默认使用Issue作为响应方式）是否可用，满足10分，不满足6分。 |
-| 技术生态 | 采用度分析 | 中 | 否 | 引入软件采用度分析，优选在业界广泛应用软件<br>【建议】<br>1. 优选主流的供应商/社区或社区项目；<br>2. 优选在业界成熟应用或产品实际使用效果好的软件； | 设置评分。<br>评分细则待定 |
-| 技术生态 | 软件质量 | 中 | 否 | 引入软件质量分析，包含代码规范，圈复杂度，代码复用度，测试用例覆盖度<br>【规则】<br>1. 不符合技术架构与技术演进淘汰的软件禁止引入；<br>【建议】<br>1. 技术架构优选更安全、灵活度高、支持组件化、插件化的软件；<br>2. 优选代码质量高的软件，如使用不安全函数数量/密度少、代码结构规范（圈复杂度低）、重复度低、代码调试功能可关闭、有自动化构建能力、自动化测试充分； | 设置评分。最终得分 = avg(代码重复率得分  + 测试覆盖率得分)<br>代码重复率评分:<br>0% - 2%   => 10分<br>3% - 4%   => 8分<br>5% - 9%   => 6分<br>10% - 19% => 4分<br>20% - 99% => 2分<br>100%      => 0分<br>测试覆盖率评分:<br>80% - 100% => 10分<br>70% - 79%  => 8分<br>50% - 69%  => 6分<br>30% - 49%  => 4分<br>1% - 29%   => 2分<br>0%         => 0分 |
-| 技术生态 | 专利风险 | 中 | 否 | 引入软件专利风险分析<br>【建议】<br>1. 优先选择全球专利保护社区OIN（Open Invention Network）认证软件，未认证软件需单独审视专利风险； | 设置评分。<br>评分细则待定  |
+| Basic information| Adapted repository name| Low| N/A | The repository name must meet the community requirements for unified management.<br>[Rules]<br>1. Name the repository in the format of **ohos_*****softwareName***, where ***softwareName*** must be the same as the official name.<br>2. Do not use the sub-module name of the software as the software name.| Scoring is not required. Only check whether the requirements are met.|
+| Basic information| Official website| Low| N/A | Official website of the introduced software.<br>[Rules]<br>1. Provide the official website of the software. If there is no official website, provide the project hosting address of the mainstream code hosting provider (such as GitHub and Gitee).| Scoring is not required. Only check whether the requirements are met.|
+| Basic information| Source code address| Low| N/A | Official source code download address of the introduced software.<br>[Rules]<br>1. Provide the official download address of the software version source package for traceability.| Scoring is not required. Only check whether the requirements are met.|
+| Cyber security| Binary artifact| High| Yes| Check whether the source code repository of the software contains binary artifacts.<br>[Suggestions]<br>Binary introduction is not recommended. Build the repository based on the source code. If necessary, the introduction must be decided by the TPC SIG, who can provide a building guide.| Set the score from 0 to 10, with **10** indicating the requirement is met and **0** indicating the requirement is not met.|
+| Lifecycle| Software function normalization| High| Yes| Only one piece of software with the same function is introduced in OpenHarmony and TPC.<br>[Rules]<br>1. To avoid repeated introduction, only one piece of software with the same function among proactively selected open-source software and passively dependent open-source software is introduced to OpenHarmony and TPC.| Scoring is not required. Only check whether the requirements are met.|
+| Legal compliance| License included| High| Yes| License compliance check of introduced software.<br>[Rules]<br>1. Do not use software that does not have a license or whose license is not an open source license approved by the Open Source Initiative (OSI).<br>[Suggestions]<br>1. Select the software whose project-level and file-level licenses and dependent software licenses are of the loose type.<br>2. All source code of the project contains the license header and copyright statement.| Set the score from 0 to 10. If the license is approved by OSI, **10** for a loose license, **8** for a weak loose license, and **6** for a non-loose license. If there is no project-level license or the license is not an open source license approved by OSI, the score is **0**.|
+| Legal compliance| DCO | Medium| No| Check whether the originality statement is signed by the code submitter.<br>[Suggestions]<br>1. The project submitter should sign the DCO.| Set the score from 0 to 10. If all contributors sign the DCO, the score is **10**. If some contributors sign the DCO, the score is **8**. If no contributor signs the DCO, the score is **6**.|
+| Legal compliance| License compatibility| High| Yes| Check the software license compatibility.<br>[Rules]<br>1. Do not introduce software and versions that have compatibility issues with project-level and file-level licenses.| Set the score from 0 to 10. If compatibility issues exist, the score is **0**. If there is no compatibility issue, the score is **10**.|
+| Technology ecosystem| Dependency availability| High| Yes| Check the software dependency source code.<br>[Rules]<br>1. The libraries on which the project depends are open-source software and can be obtained publicly.| Set the score from 0 to 10. If the dependent library is open-source software, the score is **10**. Otherwise, the score is **0**.|
+| Technology ecosystem| Code maintenance| High| No| Check community activeness and maintenance.<br>[Rules]<br>1. Use software in the maturity stage (indicating active code update and regular release) or growth stage (indicating active code update and frequent release). Do not use software in the decline stage (indicating no code update or new version release).| Set the score from 0 to 10. Calculate the average score using the OSS Compass activeness model in the last year, ranging from 0 to 10.|
+| Technology ecosystem| Adaptation mode| High| Yes| OH TPC adaptation mode and introduction cost evaluation.<br>[Suggestions]<br>Preferentially introduce the TPC software through JS/TS adaptation or C/C++ library porting. It is not recommended that the TPC software be introduced through Java library overriding or the introduction is for reference only.| Set the score from 0 to 10. JS/TS adaptation: **10**; C/C++ library porting: **10**; for reference only: **8**; Java library overriding: **6**.|
+| Technology ecosystem| Community support| High| No| Check community service and support.<br>[Suggestions]<br>1. It is not recommended to use the project if its community has no clear version plan, does not fix valid bugs, or does not pull requests for more than half a year.| Set the score from 0 to 10. Calculate the average score using the OSS Compass community service and support model in the last year, ranging from 0 to 10.|
+| Lifecycle| Version lifecycle| High| Yes| Check whether the community maintenance lifecycle of the introduced software version ends.<br>[Suggestions]<br>1. Versions released within two years are preferred (calculated by the review date).<br>2. Versions that have reached End of Life (EOL) are not introduced.| Set the score from 0 to 10. **10** points if a version is released in the last two years; **6** points if a version has been released for more than two years; **4** points if no version is released; **0** point if a version has been archived in the repository.| 
+| Cyber security| Security vulnerability| High| Yes| Check whether the introduced software and dependent source code have public vulnerabilities that are not fixed.<br>[Rules]<br>1. Do not use software (including passively dependent software) that reports positive virus alarms.<br>2. Do not use software with known vulnerabilities that are not fixed.| Set the score from 0 to 10. **10** points if no publicly unfixed vulnerability exists; **0** point if publicly unfixed vulnerabilities exist.|
+| Cyber security| Vulnerability response mechanism| High| No| Check the vulnerability response mechanism of the introduced software.<br>[Rules]<br>1. The introduced open-source software must have a vulnerability feedback and fixing tracking management mechanism.| Set the score from 0 to 10. **10** points if the vulnerability response link (issue is used as the response mode by default) is available; **6** points if it is not available.|
+| Technology ecosystem| Usage analysis| Medium| No| Usage analysis of the introduced software. Widely used software in the industry is preferred.<br>[Suggestions]<br>1. Mainstream suppliers/communities or community projects are preferred.<br>2. Software that is maturely used in the industry or has good performance is preferred.| Set the score from 0 to 10.<br>Scoring rules are to be determined.|
+| Technology ecosystem| Software quality| Medium| No| Quality analysis of the introduced software, including code standards, cyclomatic complexity, code reuse, and test case coverage.<br>[Rules]<br>1. Do not introduce software that does not comply with the technical architecture and technology evolution.<br>[Suggestions]<br>1. Select more secure and flexible software that supports component-based and plugin-based technical architecture.<br>2. Select software with high code quality: few unsafe functions, standard code structure (low cyclomatic complexity), low repetition rate, code debugging function disabling, automatic build capability, and sufficient automatic tests.| Set the score from 0 to 10. <br>Final score = (Score of code repetition rate + Score of test coverage rate) / 2<br>Score of code repetition rate:<br>0% - 2% => 10<br>3% - 4% => 8<br>5% - 9% => 6<br>10% - 19% => 4<br>20% - 99% => 2<br>100% => 0<br>Score of test coverage rate:<br>80% - 100% => 10<br>70% - 79% => 8<br>50% - 69% => 6<br>30% - 49% => 4<br>1% - 29% => 2<br>0% => 0|
+| Technology ecosystem| Patent risk| Medium| No| Risk analysis of introduced software patents.<br>[Suggestions]<br>1. Preferentially select software certified by the global patent protection community Open Invention Network (OIN). For software that has not been certified, patent risks need to be separately reviewed.| Set the score from 0 to 10.<br>Scoring rules are to be determined. |
 |    |
 
-### 毕业项目指标字典
-**毕业项目**阶段涉及检查项及评分规则见下表：
-| **维度** | **指标名称** | **重要性** | **指标意义** | **检查/评分规则** |
+### Graduated Project
+The following table lists the check items and scoring rules.
+| **Dimension**| **Indicator**| **Importance**| **Meaning**| **Check/Scoring Rules**|
 |------|------|------|------|------|
-| 合法合规 | 许可头与版权声明 | 高 | 孵化软件源文件许可头与版权声明检查：项目的所有源码必须包含许可头与版权声明。 | 设置评分。满足10分，不满足0分 |
-| 合法合规 | 片段引用 | 高 | 片段引用源代码应申明其原始License和Copyright，并禁止变更其原始License和Copyright声明；片段引用的源代码的License和项目的License须保证兼容性。 | 	设置评分，满足10分，不满足0分 |
-| 合法合规 | DCO | 中 | 孵化项目代码提交者原创性声明签署检查：所有孵化期新增代码代码提交者都应签署DCO。	| 设置评分。项目孵化期所有贡献者签署DCO 10分，不满足0分 |
-| 合法合规 | 许可证包含 | 高 | 孵化软件许可证合规性检查：仓库标准位置包含许可证且许可证为OSI批准的开源许可证。引用或适配的开源软件必须在其根目录提供README.OpenSource文件，在该文件中准确描述上游软件名、许可证、许可文件位置、版本、对应版本的上游社区地址、软件的维护Owner、功能描述。 | 设置评分。满足10分，不满足0分 |
-| 合法合规 | 许可证兼容性 | 高 | 软件许可证兼容性检查：针对衍生作品代码，检查上游软件的许可证是否允许贡献者将本衍生作品代码进行开源贡献，以及上游软件的许可证允许贡献者采用何种许可证进行贡献。 | 设置评分。软件项目级、文件级许可证存在兼容性问题0分，无兼容性问题10分 |
-| 合法合规 | 许可证与版权声明防篡改 | 高 | 软件涉及第三方开源软件的许可证和版权声明篡改检查: 通过上游软件衍生的作品应当完整保留原上游软件的License及Copyright信息，项目中不能篡改第三方开源软件的许可证和版权声明。 | 设置评分。满足10分，不满足0分 |
-| 网络安全 | 二进制制品 | 高 | 孵化软件源码仓库是否包含二进制制品检查：源码仓库包含二进制增加用户风险，不允许。 | 设置评分。满足10分，不满足0分 |
-| 网络安全 | 安全漏洞 | 高 | 孵化软件及依赖源码是否有公开未修复漏洞检查：项目被公开超过60天的中等或更高严重程度的漏洞必须被修复，所有致命漏洞必须完成修复。 | 设置评分，满足10分，不满足0分 |
-| 网络安全 | 软件包签名 | 中 | 孵化项目软件包数据签名校验检查: 项目发布的版本需要进行数字签名，以校验下载包的完整可靠。 |	设置评分。软件包分发包含数字校验10分，不包含6分 |
-| 技术生态 | README |	高 | 仓库须在特定位置包含README文档，且命名、内容符合规范（简明扼要地描述本项目的功能，显示项目的孵化状态）。| 设置评分。满足10分，不满足0分 |
-| 技术生态 | 构建文档 | 高 | 仓库须在特定位置或README中提供构建文档。 |	设置评分。满足10分，不满足0分 |
-| 技术生态 | 接口文档 | 高 | 仓库须在特定位置提供接口文档。 | 设置评分。满足10分，不满足0分 |
-| 技术生态 | Committers文件 | 中 | 孵化项目Committers文件检查：维护一个具备决策权的贡献者的公开列表。 | 设置评分，满足10分，不满足0分 |
-| 技术生态 | 问题管理机制 | 中 | 孵化软件问题管理、跟踪系统检查: 项目必须提供issue跟踪所有问题，并对登记的issue应进行合理的分类、分级	。 | 设置评分。项目提供issue跟踪所有问题6分，未实现0分，对登记的issue应进行合理的分类或分级8分，分类且分级10分（项目提供issue跟踪所有问题6分，未实现0分，分类10分） |
-| 技术生态 | 问题响应比例 | 中 | 孵化软件问题响应检查: 项目需响应过去2~12个月的大多数Issues（>80%) | 设置评分。项目过去6个月的Issues响应比例80%以下6分，以上10分 |
-| 技术生态 | 问题响应时长 | 中 | 孵化软件问题时长检查： 项目在过去6个月收到的本项目涉及的三方软件的任何漏洞报告的初始响应时间必须小于或等于14天。 | 设置评分。项目在过去6个月收到的本项目涉及的三方软件的任何漏洞报告的初始响应时间小于或等于14天10分，14天到30天8分，未响应0分，其他6分 |
-| 技术生态 | 代码评审机制 | 中 | 孵化项目代码评审机制检查：项目代码合入前须经过评审。 |	设置评分。项目代码合入前审查比例超过80% 10分，60%-80% 6分，其他0分 |
-| 技术生态 | 可构建 | 高 | 孵化项目可构建出可工作的系统检查：项目必须支持从源代码构建出可工作的系统，且应该仅使用业界可公开获得的构建工具。 | 设置评分，满足10分，不满足0分 |
-| 技术生态 | CI集成 | 高 | 孵化项目CI集成检查： 项目支持与社区现有工具链集成并提供CI服务。 | 设置评分，满足10分，不满足0分 |
-| 技术生态 | 测试覆盖度 | 高 | 代码质量检查，要求不使用不安全函数、代码结构规范（圈复杂度低）、重复度低、自动化测试充分。 |	设置评分。最终得分 = avg(代码重复率得分  + 测试覆盖率得分)<br>代码重复率评分:<br>0% - 2%   => 10分<br>3% - 4%   => 8分<br>5% - 9%   => 6分<br>10% - 19% => 4分<br>20% - 99% => 2分<br>100%      => 0分<br>测试覆盖率评分:<br>80% - 100% => 10分<br>70% - 79%  => 8分<br>50% - 69%  => 6分<br>30% - 49%  => 4分<br>1% - 29%   => 2分<br>0%         => 0分
-| 技术生态 | 回合上游 |	高 | 孵化软件适配、新增特性推荐回合上游社区，毕业前需检查是否实施回合动作（在上游社区建立Issue、PR讨论回合需求），受限于上游社区业务规划和开源策略，不要求特性代码最终合入上游分支，但需保留相关提案和讨论记录（上游社区Issue和PR即可）。 | 设置评分。在上游社区建立回合Issue和PR 6分，未完成0分，特性合入上游分支 10分。 |
-| 生命周期 | 生命周期申明 | 高 | 发布软件版本须在版本发布文档中对生命周期进行申明或者提供社区统一生命周期管理策略。 | 	设置评分，满足10分，不满足0分 |
-| 生命周期 | Release Notes | 中 | 孵化项目Release Notes检查: 项目版本发布需在特定位置包含Release Notes，提供清晰明了的版本变更说明。 | 设置评分，满足10分，不满足0分 |
+| Legal compliance| License header and copyright statement| High| Check the license header and copyright statement of the source file of the incubating software. All source code of the project must contain the license header and copyright statement.| Set the score from 0 to 10, with **10** indicating the requirement is met and **0** indicating the requirement is not met.|
+| Legal compliance| Snippet reference| High| A snippet of source code referenced should declare the original license and copyright statement, which cannot be changed. The license of the source code referenced must be compatible with that of the project.| 	Set the score from 0 to 10, with **10** indicating the requirement is met and **0** indicating the requirement is not met.|
+| Legal compliance| DCO | Medium| Check whether the new code submitters all sign the DCO during incubation.	| Set the score from 0 to 10. **10** points if all contributors sign the DCO; **0** point otherwise.|
+| Legal compliance| License included| High| Check whether the incubating software contains an OSI-approved open source license. The referenced or adapted open-source software must provide the **README.OpenSource** file in the root directory of the software repository and include the following information in the file: upstream software name, license, license file location, version, upstream community address of the corresponding version, software maintenance owner, and function description.| Set the score from 0 to 10, with **10** indicating the requirement is met and **0** indicating the requirement is not met.|
+| Legal compliance| License compatibility| High| Check whether the upstream software license allows contributors to open source the derivative work code and which license is allowed.| Set the score from 0 to 10. If compatibility issues exist, the score is **0**. If there is no compatibility issue, the score is **10**.|
+| Legal compliance| License and copyright statement anti-tampering| High| Check whether the license and copyright statement of third-party open-source software are tampered with. The license and copyright information of the original upstream software must be retained for works derived from the upstream software. The license and copyright statement of third-party open-source software cannot be tampered with in the project.| Set the score from 0 to 10, with **10** indicating the requirement is met and **0** indicating the requirement is not met.|
+| Cyber security| Binary artifact| High| Check whether the source repository of the incubating software contains binary artifacts. Binary artifacts are not allowed because they will increase user risks.| Set the score from 0 to 10, with **10** indicating the requirement is met and **0** indicating the requirement is not met.|
+| Cyber security| Security vulnerability| High| Check whether the incubating software and dependent source code have disclosed vulnerabilities that have not been fixed. Vulnerabilities of medium or higher severity that have been disclosed for more than 60 days and all critical vulnerabilities must be fixed.| Set the score from 0 to 10, with **10** indicating the requirement is met and **0** indicating the requirement is not met.|
+| Cyber security| Software package signature| Medium| Check the data signature verification for software packages of incubating projects. Digital signatures must be provided for the released versions of projects to verify the integrity and reliability of downloaded packages.|	Set the score from 0 to 10. **10** points if digital verification is included; **6** points otherwise.|
+| Technology ecosystem| README |	High| The repository must contain a README file in a specific location, and the names and content must comply with the standards (that is, brief description of project functions and incubation status).| Set the score from 0 to 10, with **10** indicating the requirement is met and **0** indicating the requirement is not met.|
+| Technology ecosystem| Build document| High| The repository must provide build documents in a specific path or the README file.|	Set the score from 0 to 10, with **10** indicating the requirement is met and **0** indicating the requirement is not met.|
+| Technology ecosystem| API reference| High| The repository shall provide API reference in specific path.| Set the score from 0 to 10, with **10** indicating the requirement is met and **0** indicating the requirement is not met.|
+| Technology ecosystem| Committers file| Medium| Check the Committers file of the incubating project. Maintain a public list of committers with decision-making rights.| Set the score from 0 to 10, with **10** indicating the requirement is met and **0** indicating the requirement is not met.|
+| Technology ecosystem| Issue management mechanism| Medium| Check the incubating software issue management and tracking system. The project must submit issues to track all problems, and classify and rate the registered issues.  | Set the score from 0 to 10. **10** points if the issues are classified and rated; **8** points if the registered issues are classified or rated; **6** points if the project submits issues to track all problems; **0** point if the requirements are not met.|
+| Technology ecosystem| Issue response rate| Medium| Check the incubating software issue response. The project needs to respond to over 80% issues submitted in the past 2 to 12 months.| Set the score from 0 to 10. **6** points if the response rate in the past six months is less than 80%; **10** points otherwise.|
+| Technology ecosystem| Issue response duration| Medium| Check the issue response duration of the incubating software. The initial response time of any vulnerability report of third-party software received in the past six months must be less than or equal to 14 days.| Set the score from 0 to 10. **10** points if the issue response duration is less than or equal to 14 days; **8** points if the duration lasts from 14 to 30 days; **0** point if there is no response; **6** points in other cases.|
+| Technology ecosystem| Code review mechanism| Medium| Check the code review mechanism of incubating projects. Project code must be reviewed before being merged.|	Set the score from 0 to 10. **10** points if the review rate exceeds 80%; **6** points if the review rate ranges from 60% to 80%; **0** point for others.|
+| Technology ecosystem| Buildability| High| Check whether the incubating project can build a working system. The project must support the building of a working system from the source code, and only open-source build tools can be used.| Set the score from 0 to 10, with **10** indicating the requirement is met and **0** indicating the requirement is not met.|
+| Technology ecosystem| CI integration| High| CI integration check for incubating projects. The project should support the integration with the existing toolchain of the community and provide CI services.| Set the score from 0 to 10, with **10** indicating the requirement is met and **0** indicating the requirement is not met.|
+| Technology ecosystem| Test coverage| High| Code quality check. Standard code structure (low cyclomatic complexity), low repetition rate, and fully automated tests are required while unsafe functions are not allowed.|	Set the score from 0 to 10. <br>Final score = (Score of code repetition rate + Score of test coverage rate) / 2<br>Score of code repetition rate:<br>0% - 2% => 10<br>3% - 4% => 8<br>5% - 9% => 6<br>10% - 19% => 4<br>20% - 99% => 2<br>100% => 0<br>Score of test coverage rate:<br>80% - 100% => 10<br>70% - 79% => 8<br>50% - 69% => 6<br>30% - 49% => 4<br>1% - 29% => 2<br>0% => 0
+| Technology ecosystem| Incorporation with the upstream|	High| Adapted or new features of the incubating software are recommended to be incorporated into the upstream community. Before graduation, check whether the incorporation is implemented (such as submitting issues in the upstream community and pulling requests to discuss the requirements). Due to the service planning and open source policy of the upstream community, the feature code does not need to be incorporated into the upstream branch, however, related proposals and discussion records (issues and PRs) must be kept.| Set the score from 0 to 10. **10** points if the features are incorporated into the upstream branch; **6** points if incorporation issues and PRs are created in the upstream community; **0** point if the requirements are not met.|
+| Lifecycle| Lifecycle statement| High| The released software must declare the lifecycle in the version release document or provide a unified lifecycle management policy for the community.| 	Set the score from 0 to 10, with **10** indicating the requirement is met and **0** indicating the requirement is not met.|
+| Lifecycle| Release Notes | Medium| Release notes check for incubating projects. A released version must contain a clear release note in a specific position, describing version changes.| Set the score from 0 to 10, with **10** indicating the requirement is met and **0** indicating the requirement is not met.|
 | |
 
-# TPC治理平台
-平台原型当前基于开源项目[OSS-Compass](https://compass.gitee.com/)构建，OSS-Compass是为开源社区健康、生态分析提供的公共SaaS平台，收集多种平台大量开源项目数据，能够更好的帮助OpenHarmony TPC治理完成选型评估、开发监控、生命周期维护等任务。
+# TPC Governance Platform
+The platform prototype is built based on the open-source project [OSS Compass](https://compass.gitee.com/). OSS Compass is a public SaaS platform for health and ecosystem analysis of open-source communities. It collects a large amount of open-source project data from multiple platforms to help OpenHarmony-TPC governance complete tasks such as selection evaluation, development monitoring, and lifecycle maintenance.
 
-TPC治理相关功能作为模块在OSS-Compass Saas平台对外提供服务，当前仅面向受邀请开发者/组织试用，用户可登陆平台后选择对应导航栏或者点击[链接](https://compass.gitee.com/oh)进入，见图2。
-
-<p align="center">
-  <img src="./imgs/oss-compass-navigation-bar.png" alt="Description" width="600"/>
-</p>
-
-<p align="center">图2 OSS-Compass平台导航栏</p>
-
-用户登陆后导航栏无**OpenHarmony**条目，说明账户不在初始开放名单中，对于第一次登陆OSS-Compass平台的用户不可见该栏目也是如此，请通过邮件发送账户信息（昵称和邮箱，获取方式见[查看账户信息](#查看账户信息)章节）以及申请原因到 yinyuancao@163.com 或 lishengbao147@gmail.com，我们将尽快处理并反馈您结果。
-
-# 平台使用指导
-部分用户可能未接触过OSS-Compass平台，以及新增OpenHarmony治理模块，本章节将依次对相关操作进行说明，用户可按照个人需求跳转到对应小节，不会对整体内容理解产生影响。
-
-## 平台注册
-用户可通过访问[OSS-Compass主页](https://compass.gitee.com/)后选择**登陆**（ 见图3） ，或者直接访问[OSS-Compass登陆](https://compass.gitee.com/auth/signin)进入相关页面，当前平台用户注册仅支持直接以Github、Gitee账户登陆后自动完成注册（见图4），如您无以上平台账户请前往对应平台注册。
+TPC governance functions are provided as modules on the OSS-Compass SaaS platform for external systems. Currently, only invited developers and organizations can use the functions for trial. Users can log in to the platform and choose **OpenHarmony** on the navigation bar, or click [here](https://compass.gitee.com/oh) to access, as shown in Figure 2.
 
 <p align="center">
-  <img src="./imgs/oss-compass-navigation-bar-all.png" alt="Description" width="600"/>
+  <img src="./imgs/oss-compass-navigation-bar_en.png" alt="Description" width="600"/>
 </p>
 
-<p align="center">图3 OSS-Compass平台导航栏(含右侧)</p>
+<p align="center">Figure 2 Navigation bar on OSS-Compass</p>
+
+If no **OpenHarmony** item is displayed in the navigation bar after login, the account is not in the initial open list or it is the first login. In this case, send your account information, including nickname and email address, (for details about how to obtain the account information, see [Viewing Account Information](#viewing-account-information)) and the application reason to yinyuancao@163.com or lishengbao147@gmail.com. We will handle the issue and provide feedback as soon as possible.
+
+# How to Use
+This section describes how to use the OSS Compass platform and the new **OpenHarmony** module. You can go to the corresponding topic as required.
+
+## Platform Registration
+You can visit the [OSS Compass homepage](https://compass.gitee.com/) and click **Sign In** (see Figure 3), or directly visit the [OSS Compass sign-in page](https://compass.gitee.com/auth/signin). Currently, you can only sign in to the platform using a GitHub or Gitee account for automatic registration (see Figure 4). If you do not have a platform account, register one on the corresponding platform.
+
+<p align="center">
+  <img src="./imgs/oss-compass-navigation-bar-all_en.png" alt="Description" width="600"/>
+</p>
+
+<p align="center">Figure 3 Navigation bar on OSS Compass (including the right side)</p>
 
 
 <p align="center">
-  <img src="./imgs/oss-compass-signin.png" alt="Description" width="300"/>
+  <img src="./imgs/oss-compass-signin_en.png" alt="Description" width="300"/>
 </p>
 
-<p align="center">图4 OSS-Compass登陆</p>
+<p align="center">Figure 4 Sign-in page on OSS Compass</p>
 
-选择对应平台登陆按钮后将跳转到相应平台完成鉴权，通过后将自动跳转回OSS-Compass用户界面。Github与Gitee鉴权/登陆界面见图5，图6，注意，当您选择通过登陆自动创建OSS-Compass账户是代表您同意OSS-Compass的《使用条款》和《隐私协议》，建立您在选择登陆平台和账户前在登陆界面点击相关文件仔细阅读内容中条款，无异议后再进行登陆动作。三方登陆鉴权时我们仅获取您第三方账户基本信息，相关数据我们将严格按照上述文件规定场景使用，不会用作其他用途。
+After you click one of the sign-in buttons, the corresponding platform is displayed for authentication. After the authentication is successful, the OSS Compass user interface is automatically displayed. Figure 5 and Figure 6 show the authentication and sign-in pages of GitHub and Gitee. Note that if you choose to automatically create an OSS-Compass account through sign-in, you agree to the Terms of Use and Privacy Agreement of OSS Compass. You are advised to read the terms and agreement carefully before sign-in. During third-party sign-in authentication, only the basic account information is obtained. Related data will be used in strict accordance with the scenarios specified in the preceding documents and will not be used for other purposes.
 
 <p align="center">
   <img src="./imgs/tpc-github-signin.png" alt="Description" width="300"/>
 </p>
 
-<p align="center">图5 Github登陆/鉴权</p>
+<p align="center">Figure 5 GitHub login/authentication</p>
 
 
 <p align="center">
-  <img src="./imgs/tpc-gitee-signin.png" alt="Description" width="600"/>
+  <img src="./imgs/tpc-gitee-signin_en.png" alt="Description" width="600"/>
 </p>
 
-<p align="center">图6 Gitee登陆/鉴权</p>
+<p align="center">Figure 6 Gitee login/authentication</p>
 
-## 查看账户信息
-你可以直接通过登陆后导航栏中用户头像下**账户设置**或者[User Profile](https://compass.gitee.com/settings/profile)链接直接查看用户信息，见图7。
+## Viewing Account Information
+You can view user information by choosing **Account Setting** on the drop-down menu under the user avatar after sign-in, or click [User Profile](https://compass.gitee.com/settings/profile) to directly access, as shown in Figure 7.
 
 <p align="center">
-  <img src="./imgs/oss-compass-profile.png" alt="Description" width="600"/>
+  <img src="./imgs/oss-compass-profile_en.png" alt="Description" width="600"/>
 </p>
 
-<p align="center">图7 OSS-Compass账户设置</p>
+<p align="center">Figure 7 Account setting on OSS Compass</p>
 
-## 沙箱（孵化准备）项目
-## 孵化项目
-### 孵化项目报告申请
-当您需要申请将相关项目进入OpenHarmony TPC孵化项目时，您需要先完成项目报告申请，你可按照**TPC治理-孵化项目-报告申请**路径进入相关页面，见图8：
+## Sandbox Project (Incubation Preparation)
+## Incubating Project
+### Applying for an Incubating Project Report
+Before turning a project to an incubating project on OpenHarmony-TPC, you need to apply for a project report by clicking **TPC Governance** > **Incubating Project** > **Report Application**, as shown in Figure 8.
 
 <p align="center">
-  <img src="./imgs/incubation-report-application.png" alt="Description" width="600"/>
+  <img src="./imgs/incubation-report-application_en.png" alt="Description" width="600"/>
 </p>
 
-<p align="center">图8 孵化项目报告申请</p>
+<p align="center">Figure 8 Report application</p>
 
-相关字段带'*'星号为必填，字段解释如下：  
-| **字段** | **描述** | **是否必选** |  
+The fields marked with an asterisk (*) are mandatory. The table below describes the fields. 
+| **Field**| **Description**| **Mandatory**|  
 |-------|-------| ------ |
-| 软件名称 | 待生成报告项目名称 | 是 |
-| 所属领域 | 根据软件性质选择对应领域分类，可选UI、数据库、网络协议等 | 是 |
-| 开发商 | 软件厂商或者作者信息，个人项目提供代码托管平台ID | 是 |
-| 官网地址 | 软件官方网站，无单独介绍网站可填写源码地址 | 是 |
-| 编程语言 | 软件主要编程语言，提供代码行数占比最高的编程语言 | 是 |
-| 源码地址 | 软件源码地址，优选提供Github、Gitee等主流代码托管平台地址 | 是 |
-| 引入方式 | 提供软件引入方式，可为Java库适配、JS/TS适配、C/C++库移植和参考 | 是 |
-| 漏洞响应机制 | 提供软件对应漏洞反馈、响应服务链接 | 是 |
+| Software name| Project name of the report.| Yes|
+| Domain| Domain classified based on the software type. The options include UI, database, and network protocol.| Yes|
+| Developer| Software vendor or author information. The code hosting platform ID is provided for individual projects.| Yes|
+| Official website| Official website of the software. If there is no official website, enter the source code address.| Yes|
+| Programming language| Major software programming language (with the highest percentage of code lines)| Yes|
+| Source code address| Software source code address. The addresses of mainstream code hosting platforms such as GitHub and Gitee are preferred.| Yes|
+| Introduction mode| Software introduction modes are provided, such as Java library adaptation, JS/TS adaptation, or C/C++ library porting and reference.| Yes|
+| Vulnerability response mechanism| Links are provided for vulnerability feedback and response services.| Yes|
 
-填写完相关字段后点击**提交**按钮将跳转到**申请列表界面**。
+After filling in related fields, click **Submit** to redirect to the **Application List** page.
 
-### 孵化项目报告查看
-完成报告提交后可在**TPC治理-孵化项目-申请列表**查看申请报告和历史报告状态，见图9： **生成中**表示项目正在分析，**生成成功**表示报告已生成，可点击查看报告详情，见图10。
-
-<p align="center">
-  <img src="./imgs/incubation-report-list.png" alt="Description" width="600"/>
-</p>
-
-<p align="center">图9 孵化项目报告列表</p>
+### Viewing the Incubating Project Report
+After the report is submitted, you can view the application report and historical report status on the **Application List** page in **TPC Governance** > **Incubating Project** (as shown in Figure 9). **Generating** indicates that the project is being analyzed, and **Finished** indicates that the report has been generated. You can click the report to view the details, as shown in Figure 10.
 
 <p align="center">
-  <img src="./imgs/incubation-report-details.png" alt="Description" width="600"/>
+  <img src="./imgs/incubation-report-list_en.png" alt="Description" width="600"/>
 </p>
 
-<p align="center">图10 孵化项目报告详情</p>
-
-**注：** 当前平台提供**基础信息修改**能力，用户可在报告详情界面基础信息栏点击右上角修改按钮直接修正信息，当前仅支持软件名称、领域、开发商等基础信息修改，且要求相关修改人员具有报告管理权限（通常为报告提交人）。如您在基础信息栏目未见修改按钮，说明您不具备此报告的修改权限，可联系报告提交人操作。
-
-### 孵化项目申请
-完成孵化项目报告生成后，可进行孵化项目申请，可按照**TPC治理-孵化项目-选型申请**路径进入申请界面，见图11：
+<p align="center">Figure 9 Report list</p>
 
 <p align="center">
-  <img src="./imgs/incubation-project-application.png" alt="Description" width="600"/>
+  <img src="./imgs/incubation-report-details_en.png" alt="Description" width="600"/>
 </p>
 
-<p align="center">图11 孵化项目申请界面</p>
+<p align="center">Figure 10 Report details</p>
 
-点击选择软件选择对应报告：
+**NOTE**<br>You can click the modification icon in the upper right corner of the basic information area on the report details page to modify the information. Currently, only the software name, domain, and developer can be modified, and the one who modifies the information (usually the report submitter) must have the report management permission. If you cannot find the modification icon in the area, you do not have the permission to modify the report. In this case, contact the report submitter.
+
+### Applying for an Incubating Project
+After the report is generated, you can apply for an incubating project by clicking **TPC Governance** > **Incubating Project** > **Report Application**, as shown in Figure 11.
 
 <p align="center">
-  <img src="./imgs/incubation-project-application-report-choose.png" alt="Description" width="600"/>
+  <img src="./imgs/incubation-project-application_en.png" alt="Description" width="600"/>
 </p>
 
-<p align="center">图12 孵化项目申请报告选择界面</p>
+<p align="center">Figure 11 Application page</p>
 
-选择报告后完成提交需进一步补充孵化周期、需求来源、建仓等信息，相关内容均为必填：
+Select a software report on the **Selection Application** page.
 
 <p align="center">
-  <img src="./imgs/incubation-project-application-info.png" alt="Description" width="600"/>
+  <img src="./imgs/incubation-project-application-report-choose_en.png" alt="Description" width="600"/>
 </p>
 
-<p align="center">图13 孵化项目申请信息填写</p>
+<p align="center">Figure 12 Selection page</p>
 
-完成相关信息填写后提交申请将跳转至Gitee仓库**OpenHarmony-TPC/docs**创建Issue，Issue内容已根据社区所填内容自动生成，再次检查无误后可直接点击创建Issue按钮：
+After the report is selected and submitted, information such as the incubation period, requirement source, and adapted repository is mandatory.
 
 <p align="center">
-  <img src="./imgs/incubation-issue-create.png" alt="Description" width="600"/>
+  <img src="./imgs/incubation-project-application-info_en.png" alt="Description" width="600"/>
 </p>
 
-<p align="center">图14 孵化项目申请Issue创建</p>
+<p align="center">Figure 13 Information filling</p>
 
-Issue完成创建后，TPC SIG Leader和申请项目对应垂域Committer将收到邮件通知。
+After you fill in related information and submit the application, the Gitee repository **OpenHarmony-TPC/docs** is displayed for you to create an issue, whose content is automatically generated based on the information. After checking that the information is correct, you can create the issue.
+
+<p align="center">
+  <img src="./imgs/incubation-issue-create_en.png" alt="Description" width="600"/>
+</p>
+
+<p align="center">Figure 14 Issue creation</p>
+
+After the issue is created, TPC SIG leaders and domain committers will receive an email notification.
