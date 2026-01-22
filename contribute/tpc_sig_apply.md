@@ -24,10 +24,6 @@ You need to apply for an incubation report and an incubating project on [OSS Com
 
 When applying for an incubating project, you need to clarify the risk items in the incubation report. Otherwise, the application cannot pass the TPC_SIG review. The details are as follows.
 
-&nbsp;![Risk item](../imgs/risk_display.png)
-
-&nbsp;![Risk clarification](../imgs/risk_explain.png)
-
 After all risk items are clarified, wait for the review by the owner of each domain (including the TPC_SIG leader, domain committer, compliance expert, and legal expert). After the report passes, you can submit the online report to the TPC_SIG meeting for pre-review.
 
 **4.** Apply for TPC_SIG meeting.
@@ -67,6 +63,5 @@ After the e-flow is approved by the architecture SIG, you can log in to the Open
     The following figure shows the procedure.<br>
     &nbsp;![Repository creation procedure](../imgs/warehouse_create_step_en.png)
 3. Filling in the SIG repository application.<br>
-    &nbsp;![Content filling](../imgs/warehouse_infomations.png)<br>
     ***After the application is approved by the architecture SIG, the meeting minutes are uploaded to https://lists.openatom.io/hyperkitty/list/dev@openharmony.io/. You can search for the meeting minutes by time on this website.***
 4. Submit the application. You can contact the approver in the `Approver` column. After the application is approved, the repository is automatically created.
