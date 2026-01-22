@@ -5,8 +5,6 @@ Generally, third-party C/C++ libraries have higher running efficiency than JS/TS
 
 C/C++ adaptation issues and solutions
 
-![img](../../imgs/c_migrate.png)
-
 The preceding figure shows the process, key blocking points, and solutions for porting a third-party C/C++ library. The following describes how to efficiently port this library to OpenHarmony.
 
 ## Step 1: Runtime Dependency Analysis

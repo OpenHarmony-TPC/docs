@@ -4,8 +4,6 @@
 
 The process of contributing a third-party library to [OpenHarmony-TPC](https://gitcode.com/openharmony-tpc) is as follows.
 
-![Co-construction process](../imgs/tpc_contribute_process.png)
-
 According to the preceding process, co-contributors need to apply for SIG repository creation, gated check-in permission, and SIG incubation and graduation. This document describes detailed application procedures.
 
 ## OpenHarmony-SIG Repository Creation
@@ -19,8 +17,6 @@ For details, see [Applying for Repository Creation on OpenHarmony-TPC](./tpc_sig
 
   1. Create an XML configuration file for the third-party repository in the [manifest](https://gitcode.com/openharmony-sig/manifest) repository of OpenHarmony-sig.
   2. Log in to the [OpenHarmony Digital Collaboration Platform](http://ci.openharmony.cn/workbench/cicd/codecontrol/list) and choose **SIG Management** > **Pipeline** to create a pipeline on the **My pipeline** page, as shown in the following figure.<br>
-    &nbsp;![Gated check-in](../imgs/pipeline_process_info1.png)
-    &nbsp;![Gated check-in](../imgs/pipeline_process_info2.png)
 
     The preceding figure shows the content to be filled in for requesting the gated check-in permission. Retain the default content for other parts. Precompilation command for the OpenHarmony-TPC open-source third-party library:
 
@@ -59,12 +55,9 @@ The incubation process includes:
    1. Log in to the [OpenHarmony Digital Collaboration Platform](http://ci.openharmony.cn/workbench/cicd/codecontrol/list).
    2. Choose **SIG Management** > **Incubation Report** > **My incubation report** > **Create an incubation report**.
 
-      &nbsp;![Incubation approval selection](../imgs/warehouse_create_step_en.png)
+      &nbsp;![Incubation approval selection](../imgs/incubate_step_en.png)
 
    3. Fill in the incubation report.
-
-      &nbsp;![Incubation report 1](../imgs/incubate_content1.png)
-      &nbsp;![Incubation report 2](../imgs/incubate_content.png)
 
 ## Merging the Repository to OpenHarmony-TPC
 
