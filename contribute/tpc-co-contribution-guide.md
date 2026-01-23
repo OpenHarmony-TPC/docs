@@ -42,11 +42,11 @@ The incubation process includes:
 
 - Incubation pre-review<br>
   The incubation pre-review meeting is scheduled every Tuesday morning. The steps of the incubation preview are as follows:
-  1. [Apply for a review](https://gitcode.com/will_delete_OH_20250511/community/blob/master/zh/sig_governance.md#232-%E7%94%B3%E8%AF%B7%E8%B4%A8%E9%87%8Fsig%E5%AD%B5%E5%8C%96%E5%87%86%E5%87%BA%E8%AF%84%E5%AE%A1). Each review application must be submitted before last Sunday.
+  1. Apply for a review. Each review application must be submitted before last Sunday.
   2. Prepare pre-review materials. (Check whether there are known issues during repository creation, and ensure that these issues have been resolved before the review.) You can refer to the [pre-review material template](https://gitcode.com/openharmony/community/blob/master/sig/sig_architecture/meetings/repository_review_template.pptx).
 - Approval review<br>
   After the incubation pre-review is passed, apply for the quality SIG incubation approval review. The meeting is scheduled in the afternoon of each Tuesday.
-  1. [Apply for a review](https://gitcode.com/will_delete_OH_20250511/community/blob/master/zh/sig_governance.md#23-%E4%BB%93%E5%BA%93%E5%AD%B5%E5%8C%96%E5%87%86%E5%87%BA).
+  1. Apply for a review.
   2. Prepare incubation approval materials by referring to [Graduation Review Checklist](https://gitcode.com/openharmony/community/blob/master/sig/sig_qa/guidance_for_incubation_project_graduation.md#graduation-review-checklist).
   3. The `code check report`, `OAT scanning report`, `Foss license scanning report`, `documentation standardization scanning report`, `vulnerability scanning report`, `virus scanning report`, and `XTS test report` are preferentially obtained from the incubation approval process on the OpenHarmony Digital Collaboration Platform. If the reports fail to be obtained, use other methods.
 

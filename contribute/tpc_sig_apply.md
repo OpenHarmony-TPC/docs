@@ -56,7 +56,6 @@ After all risk items are clarified, wait for the review by the owner of each dom
 After the e-flow is approved by the architecture SIG, you can log in to the OpenHarmony Digital Collaboration Platform for repository creation.
 
 1. Log in to the [OpenHarmony Digital Collaboration Platform](http://ci.openharmony.cn/workbench/cicd/codecontrol/list).<br>
-   &nbsp;![Login](../imgs/ci_login1.png)
    &nbsp;![Login](../imgs/ci_login2_en.png)
 
 2. Create a SIG on the **SIG Repository** page.<br>
