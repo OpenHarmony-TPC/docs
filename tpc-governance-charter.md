@@ -1,5 +1,3 @@
-![TPC charter overview](./imgs/charter1_en.png)
-
 # 1 TPC's Vision and Mission
 
 TPC has build a sustainable ecosystem for third-party libraries of OpenHarmony applications, and created an incubator and a preferred platform for OpenHarmony Third Party Component (TPC) projects.
