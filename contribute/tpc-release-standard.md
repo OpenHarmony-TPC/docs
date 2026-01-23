@@ -16,4 +16,4 @@ You can publish the third-party libraries of OpenHarmony-TPC to the [OpenHarmony
 4. It must contain a license file.
 5. It must contain a changelog file.
 6. Its version number should meet the standards.
-   For details, see [OpenHarmony-TPC Version Number Naming Rules](./rules/openharmony-tpc-version-number-naming-rules.md).
+   For details, see [OpenHarmony-TPC Version Number Naming Rules](./rules/openHarmony-tpc-version-number-naming-rules.md).

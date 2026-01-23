@@ -24,7 +24,7 @@ This repository is led by the OpenHarmony third-party library SIG under the Open
 
 - [OpenHarmony-TPC Code License Guide](./contribute/rules/openharmony-tpc-code-license-guide.md)
 - [OpenHarmony-TPC Open-Source Compliance Policy](./contribute/rules/openharmony-tpc-open-source-compliance-policy.md)
-- [OpenHarmony-TPC Version Naming Rules](./contribute/rules/openharmony-tpc-version-number-naming-rules.md)
+- [OpenHarmony-TPC Version Naming Rules](./contribute/rules/openHarmony-tpc-version-number-naming-rules.md)
 - [OpenHarmony-TPC Security Vulnerability Governance](./contribute/rules/openharmony-tpc-security-vulnerability-governance.md)
 
 # Meeting Organization

@@ -201,7 +201,3 @@ After the report is selected and submitted, information such as the incubation p
 After you fill in related information and submit the application, the Gitee repository **OpenHarmony-TPC/docs** is displayed for you to create an issue, whose content is automatically generated based on the information. After checking that the information is correct, you can create the issue.
 
 <p align="center"></p>
-
-<p align="center">Figure 14 Issue creation</p>
-
-After the issue is created, TPC SIG leaders and domain committers will receive an email notification.
