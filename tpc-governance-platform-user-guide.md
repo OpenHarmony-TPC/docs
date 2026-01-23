@@ -118,10 +118,7 @@ After you click one of the sign-in buttons, the corresponding platform is displa
 
 <p align="center">Figure 5 GitHub login/authentication</p>
 
-
-<p align="center">
-  <img src="./imgs/tpc-gitee-signin_en.png" alt="Description" width="600"/>
-</p>
+<p align="center"></p>
 
 <p align="center">Figure 6 Gitee login/authentication</p>
 
